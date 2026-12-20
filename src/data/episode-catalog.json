@@ -1,0 +1,3396 @@
+[
+  {
+    "season": 1,
+    "episode": 1,
+    "overall": 1,
+    "title": "Pilot",
+    "director": "Jason Winer",
+    "writers": [
+      "Steven Levitan",
+      "Christopher Lloyd"
+    ],
+    "airDate": "2009-09-23",
+    "usViewers": 12.61,
+    "prodCode": "1ARG79"
+  },
+  {
+    "season": 1,
+    "episode": 2,
+    "overall": 2,
+    "title": "The Bicycle Thief",
+    "director": "Jason Winer",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2009-09-30",
+    "usViewers": 9.99,
+    "prodCode": "1ARG02"
+  },
+  {
+    "season": 1,
+    "episode": 3,
+    "overall": 3,
+    "title": "Come Fly with Me",
+    "director": "Reginald Hudlin",
+    "writers": [
+      "Dan O'Shannon"
+    ],
+    "airDate": "2009-10-07",
+    "usViewers": 8.82,
+    "prodCode": "1ARG04"
+  },
+  {
+    "season": 1,
+    "episode": 4,
+    "overall": 4,
+    "title": "The Incident",
+    "director": "Jason Winer",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2009-10-14",
+    "usViewers": 9.35,
+    "prodCode": "1ARG05"
+  },
+  {
+    "season": 1,
+    "episode": 5,
+    "overall": 5,
+    "title": "Coal Digger",
+    "director": "Jason Winer",
+    "writers": [
+      "Christopher Lloyd"
+    ],
+    "airDate": "2009-10-21",
+    "usViewers": 8.66,
+    "prodCode": "1ARG03"
+  },
+  {
+    "season": 1,
+    "episode": 6,
+    "overall": 6,
+    "title": "Run for Your Wife",
+    "director": "Jason Winer",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2009-10-28",
+    "usViewers": 9.33,
+    "prodCode": "1ARG01"
+  },
+  {
+    "season": 1,
+    "episode": 7,
+    "overall": 7,
+    "title": "En Garde",
+    "director": "Randall Einhorn",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2009-11-04",
+    "usViewers": 8.77,
+    "prodCode": "1ARG06"
+  },
+  {
+    "season": 1,
+    "episode": 8,
+    "overall": 8,
+    "title": "Great Expectations",
+    "director": "Jason Winer",
+    "writers": [
+      "Joe Lawson"
+    ],
+    "airDate": "2009-11-18",
+    "usViewers": 9.16,
+    "prodCode": "1ARG07"
+  },
+  {
+    "season": 1,
+    "episode": 9,
+    "overall": 9,
+    "title": "Fizbo",
+    "director": "Jason Winer",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2009-11-25",
+    "usViewers": 7.15,
+    "prodCode": "1ARG09"
+  },
+  {
+    "season": 1,
+    "episode": 10,
+    "overall": 10,
+    "title": "Undeck the Halls",
+    "director": "Randall Einhorn",
+    "writers": [
+      "Dan O'Shannon"
+    ],
+    "airDate": "2009-12-09",
+    "usViewers": 9.67,
+    "prodCode": "1ARG11"
+  },
+  {
+    "season": 1,
+    "episode": 11,
+    "overall": 11,
+    "title": "Up All Night",
+    "director": "Michael Spiller",
+    "writers": [
+      "Christopher Lloyd"
+    ],
+    "airDate": "2010-01-06",
+    "usViewers": 10.22,
+    "prodCode": "1ARG10"
+  },
+  {
+    "season": 1,
+    "episode": 12,
+    "overall": 12,
+    "title": "Not in My House",
+    "director": "Chris Koch",
+    "writers": [
+      "Caroline Williams"
+    ],
+    "airDate": "2010-01-13",
+    "usViewers": 7.83,
+    "prodCode": "1ARG08"
+  },
+  {
+    "season": 1,
+    "episode": 13,
+    "overall": 13,
+    "title": "Fifteen Percent",
+    "director": "Jason Winer",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2010-01-20",
+    "usViewers": 9.83,
+    "prodCode": "1ARG12"
+  },
+  {
+    "season": 1,
+    "episode": 14,
+    "overall": 14,
+    "title": "Moon Landing",
+    "director": "Jason Winer",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2010-02-03",
+    "usViewers": 9.19,
+    "prodCode": "1ARG13"
+  },
+  {
+    "season": 1,
+    "episode": 15,
+    "overall": 15,
+    "title": "My Funky Valentine",
+    "director": "Michael Spiller",
+    "writers": [
+      "Jerry Collins"
+    ],
+    "airDate": "2010-02-10",
+    "usViewers": 9.84,
+    "prodCode": "1ARG16"
+  },
+  {
+    "season": 1,
+    "episode": 16,
+    "overall": 16,
+    "title": "Fears",
+    "director": "Reginald Hudlin",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2010-03-03",
+    "usViewers": 8.01,
+    "prodCode": "1ARG18"
+  },
+  {
+    "season": 1,
+    "episode": 17,
+    "overall": 17,
+    "title": "Truth Be Told",
+    "director": "Jason Winer",
+    "writers": [
+      "Joe Lawson"
+    ],
+    "airDate": "2010-03-10",
+    "usViewers": 9.02,
+    "prodCode": "1ARG17"
+  },
+  {
+    "season": 1,
+    "episode": 18,
+    "overall": 18,
+    "title": "Starry Night",
+    "director": "Jason Winer",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2010-03-24",
+    "usViewers": 9.18,
+    "prodCode": "1ARG15"
+  },
+  {
+    "season": 1,
+    "episode": 19,
+    "overall": 19,
+    "title": "Game Changer",
+    "director": "Kevin Sullivan",
+    "writers": [
+      "Vanessa McCarthy",
+      "Joe Lawson",
+      "Alex Herschlag"
+    ],
+    "airDate": "2010-03-31",
+    "usViewers": 9.51,
+    "prodCode": "1ARG21"
+  },
+  {
+    "season": 1,
+    "episode": 20,
+    "overall": 20,
+    "title": "Benched",
+    "director": "Chris Koch",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2010-04-14",
+    "usViewers": 8.88,
+    "prodCode": "1ARG20"
+  },
+  {
+    "season": 1,
+    "episode": 21,
+    "overall": 21,
+    "title": "Travels with Scout",
+    "director": "Seth Gordon",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2010-04-28",
+    "usViewers": 10.01,
+    "prodCode": "1ARG14"
+  },
+  {
+    "season": 1,
+    "episode": 22,
+    "overall": 22,
+    "title": "Airport 2010",
+    "director": "Jason Winer",
+    "writers": [
+      "Dan O'Shannon",
+      "Bill Wrubel"
+    ],
+    "airDate": "2010-05-05",
+    "usViewers": 9.48,
+    "prodCode": "1ARG19"
+  },
+  {
+    "season": 1,
+    "episode": 23,
+    "overall": 23,
+    "title": "Hawaii",
+    "director": "Steven Levitan",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2010-05-12",
+    "usViewers": 10.34,
+    "prodCode": "1ARG23"
+  },
+  {
+    "season": 1,
+    "episode": 24,
+    "overall": 24,
+    "title": "Family Portrait",
+    "director": "Jason Winer",
+    "writers": [
+      "Ilana Wernick"
+    ],
+    "airDate": "2010-05-19",
+    "usViewers": 10.14,
+    "prodCode": "1ARG22"
+  },
+  {
+    "season": 2,
+    "episode": 1,
+    "overall": 25,
+    "title": "The Old Wagon",
+    "director": "Michael Spiller",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2010-09-22",
+    "usViewers": 12.67,
+    "prodCode": "2ARG05"
+  },
+  {
+    "season": 2,
+    "episode": 2,
+    "overall": 26,
+    "title": "The Kiss",
+    "director": "Scott Ellis",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2010-09-29",
+    "usViewers": 11.92,
+    "prodCode": "2ARG04"
+  },
+  {
+    "season": 2,
+    "episode": 3,
+    "overall": 27,
+    "title": "Earthquake",
+    "director": "Michael Spiller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2010-10-06",
+    "usViewers": 11.44,
+    "prodCode": "2ARG01"
+  },
+  {
+    "season": 2,
+    "episode": 4,
+    "overall": 28,
+    "title": "Strangers on a Treadmill",
+    "director": "Scott Ellis",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2010-10-13",
+    "usViewers": 11.45,
+    "prodCode": "2ARG02"
+  },
+  {
+    "season": 2,
+    "episode": 5,
+    "overall": 29,
+    "title": "Unplugged",
+    "director": "Michael Spiller",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2010-10-20",
+    "usViewers": 11.97,
+    "prodCode": "2ARG06"
+  },
+  {
+    "season": 2,
+    "episode": 6,
+    "overall": 30,
+    "title": "Halloween",
+    "director": "Michael Spiller",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2010-10-27",
+    "usViewers": 13.14,
+    "prodCode": "2ARG09"
+  },
+  {
+    "season": 2,
+    "episode": 7,
+    "overall": 31,
+    "title": "Chirp",
+    "director": "Michael Spiller",
+    "writers": [
+      "Dan O'Shannon"
+    ],
+    "airDate": "2010-11-03",
+    "usViewers": 12.24,
+    "prodCode": "2ARG03"
+  },
+  {
+    "season": 2,
+    "episode": 8,
+    "overall": 32,
+    "title": "Manny Get Your Gun",
+    "director": "Michael Spiller",
+    "writers": [
+      "Christopher Lloyd",
+      "Danny Zuker"
+    ],
+    "airDate": "2010-11-17",
+    "usViewers": 12.09,
+    "prodCode": "2ARG11"
+  },
+  {
+    "season": 2,
+    "episode": 9,
+    "overall": 33,
+    "title": "Mother Tucker",
+    "director": "Michael Spiller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2010-11-24",
+    "usViewers": 10.57,
+    "prodCode": "2ARG07"
+  },
+  {
+    "season": 2,
+    "episode": 10,
+    "overall": 34,
+    "title": "Dance Dance Revelation",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Ilana Wernick"
+    ],
+    "airDate": "2010-12-08",
+    "usViewers": 11.08,
+    "prodCode": "2ARG08"
+  },
+  {
+    "season": 2,
+    "episode": 11,
+    "overall": 35,
+    "title": "Slow Down Your Neighbors",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Ilana Wernick"
+    ],
+    "airDate": "2011-01-05",
+    "usViewers": 11.83,
+    "prodCode": "2ARG12"
+  },
+  {
+    "season": 2,
+    "episode": 12,
+    "overall": 36,
+    "title": "Our Children, Ourselves",
+    "director": "Adam Shankman",
+    "writers": [
+      "Dan O'Shannon",
+      "Bill Wrubel"
+    ],
+    "airDate": "2011-01-12",
+    "usViewers": 11.12,
+    "prodCode": "2ARG10"
+  },
+  {
+    "season": 2,
+    "episode": 13,
+    "overall": 37,
+    "title": "Caught in the Act",
+    "director": "Michael Spiller",
+    "writers": [
+      "Steven Levitan",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2011-01-19",
+    "usViewers": 10.94,
+    "prodCode": "2ARG13"
+  },
+  {
+    "season": 2,
+    "episode": 14,
+    "overall": 38,
+    "title": "Bixby's Back",
+    "director": "Chris Koch",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2011-02-09",
+    "usViewers": 13.16,
+    "prodCode": "2ARG16"
+  },
+  {
+    "season": 2,
+    "episode": 15,
+    "overall": 39,
+    "title": "Princess Party",
+    "director": "Michael Spiller",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2011-02-16",
+    "usViewers": 10.57,
+    "prodCode": "2ARG17"
+  },
+  {
+    "season": 2,
+    "episode": 16,
+    "overall": 40,
+    "title": "Regrets Only",
+    "director": "Dean Parisot",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2011-02-23",
+    "usViewers": 10.17,
+    "prodCode": "2ARG14"
+  },
+  {
+    "season": 2,
+    "episode": 17,
+    "overall": 41,
+    "title": "Two Monkeys and a Panda",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Carol Leifer"
+    ],
+    "airDate": "2011-03-02",
+    "usViewers": 10.11,
+    "prodCode": "2ARG15"
+  },
+  {
+    "season": 2,
+    "episode": 18,
+    "overall": 42,
+    "title": "Boys' Night",
+    "director": "Chris Koch",
+    "writers": [
+      "Steven Levitan",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2011-03-23",
+    "usViewers": 10.9,
+    "prodCode": "2ARG20"
+  },
+  {
+    "season": 2,
+    "episode": 19,
+    "overall": 43,
+    "title": "The Musical Man",
+    "director": "Michael Spiller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2011-04-13",
+    "usViewers": 9.61,
+    "prodCode": "2ARG19"
+  },
+  {
+    "season": 2,
+    "episode": 20,
+    "overall": 44,
+    "title": "Someone to Watch Over Lily",
+    "director": "Michael Spiller",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2011-04-20",
+    "usViewers": 9.95,
+    "prodCode": "2ARG18"
+  },
+  {
+    "season": 2,
+    "episode": 21,
+    "overall": 45,
+    "title": "Mother's Day",
+    "director": "Michael Spiller",
+    "writers": [
+      "Dan O'Shannon",
+      "Ilana Wernick"
+    ],
+    "airDate": "2011-05-04",
+    "usViewers": 9.9,
+    "prodCode": "2ARG21"
+  },
+  {
+    "season": 2,
+    "episode": 22,
+    "overall": 46,
+    "title": "Good Cop Bad Dog",
+    "director": "Fred Savage",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2011-05-11",
+    "usViewers": 10.15,
+    "prodCode": "2ARG22"
+  },
+  {
+    "season": 2,
+    "episode": 23,
+    "overall": 47,
+    "title": "See You Next Fall",
+    "director": "Steven Levitan",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2011-05-18",
+    "usViewers": 10.3,
+    "prodCode": "2ARG24"
+  },
+  {
+    "season": 2,
+    "episode": 24,
+    "overall": 48,
+    "title": "The One That Got Away",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2011-05-25",
+    "usViewers": 10.31,
+    "prodCode": "2ARG23"
+  },
+  {
+    "season": 3,
+    "episode": 1,
+    "overall": 49,
+    "title": "Dude Ranch",
+    "director": "Jason Winer",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2011-09-21",
+    "usViewers": 14.52,
+    "prodCode": "3ARG03"
+  },
+  {
+    "season": 3,
+    "episode": 2,
+    "overall": 50,
+    "title": "When Good Kids Go Bad",
+    "director": "Michael Spiller",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2011-09-21",
+    "usViewers": 14.54,
+    "prodCode": "3ARG02"
+  },
+  {
+    "season": 3,
+    "episode": 3,
+    "overall": 51,
+    "title": "Phil on Wire",
+    "director": "Jason Winer",
+    "writers": [
+      "Danny Zuker",
+      "Bianca Douglas"
+    ],
+    "airDate": "2011-09-28",
+    "usViewers": 13.45,
+    "prodCode": "3ARG01"
+  },
+  {
+    "season": 3,
+    "episode": 4,
+    "overall": 52,
+    "title": "Door to Door",
+    "director": "Chris Koch",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2011-10-05",
+    "usViewers": 13.24,
+    "prodCode": "3ARG04"
+  },
+  {
+    "season": 3,
+    "episode": 5,
+    "overall": 53,
+    "title": "Hit and Run",
+    "director": "Jason Winer",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2011-10-12",
+    "usViewers": 13.65,
+    "prodCode": "3ARG06"
+  },
+  {
+    "season": 3,
+    "episode": 6,
+    "overall": 54,
+    "title": "Go Bullfrogs!",
+    "director": "Scott Ellis",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2011-10-19",
+    "usViewers": 13.04,
+    "prodCode": "3ARG07"
+  },
+  {
+    "season": 3,
+    "episode": 7,
+    "overall": 55,
+    "title": "Treehouse",
+    "director": "Jason Winer",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2011-11-02",
+    "usViewers": 13.37,
+    "prodCode": "3ARG08"
+  },
+  {
+    "season": 3,
+    "episode": 8,
+    "overall": 56,
+    "title": "After the Fire",
+    "director": "Fred Savage",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2011-11-16",
+    "usViewers": 12.91,
+    "prodCode": "3ARG09"
+  },
+  {
+    "season": 3,
+    "episode": 9,
+    "overall": 57,
+    "title": "Punkin Chunkin",
+    "director": "Michael Spiller",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2011-11-23",
+    "usViewers": 12.72,
+    "prodCode": "3ARG05"
+  },
+  {
+    "season": 3,
+    "episode": 10,
+    "overall": 58,
+    "title": "Express Christmas",
+    "director": "Michael Spiller",
+    "writers": [
+      "Cindy Chupack"
+    ],
+    "airDate": "2011-12-07",
+    "usViewers": 12.2,
+    "prodCode": "3ARG10"
+  },
+  {
+    "season": 3,
+    "episode": 11,
+    "overall": 59,
+    "title": "Lifetime Supply",
+    "director": "Chris Koch",
+    "writers": [
+      "Jeffrey Richman",
+      "Bill Wrubel"
+    ],
+    "airDate": "2012-01-04",
+    "usViewers": 14.03,
+    "prodCode": "3ARG11"
+  },
+  {
+    "season": 3,
+    "episode": 12,
+    "overall": 60,
+    "title": "Egg Drop",
+    "director": "Jason Winer",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2012-01-11",
+    "usViewers": 12.12,
+    "prodCode": "3ARG12"
+  },
+  {
+    "season": 3,
+    "episode": 13,
+    "overall": 61,
+    "title": "Little Bo Bleep",
+    "director": "Chris Koch",
+    "writers": [
+      "Cindy Chupack"
+    ],
+    "airDate": "2012-01-18",
+    "usViewers": 11.89,
+    "prodCode": "3ARG14"
+  },
+  {
+    "season": 3,
+    "episode": 14,
+    "overall": 62,
+    "title": "Me? Jealous?",
+    "director": "Michael Spiller",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2012-02-08",
+    "usViewers": 12.9,
+    "prodCode": "3ARG13"
+  },
+  {
+    "season": 3,
+    "episode": 15,
+    "overall": 63,
+    "title": "Aunt Mommy",
+    "director": "Michael Spiller",
+    "writers": [
+      "Abraham Higginbotham",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2012-02-15",
+    "usViewers": 11.23,
+    "prodCode": "3ARG15"
+  },
+  {
+    "season": 3,
+    "episode": 16,
+    "overall": 64,
+    "title": "Virgin Territory",
+    "director": "Jason Winer",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2012-02-22",
+    "usViewers": 11.54,
+    "prodCode": "3ARG17"
+  },
+  {
+    "season": 3,
+    "episode": 17,
+    "overall": 65,
+    "title": "Leap Day",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2012-02-29",
+    "usViewers": 11.63,
+    "prodCode": "3ARG19"
+  },
+  {
+    "season": 3,
+    "episode": 18,
+    "overall": 66,
+    "title": "Send Out the Clowns",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan",
+      "Jeffrey Richman",
+      "Bill Wrubel"
+    ],
+    "airDate": "2012-03-14",
+    "usViewers": 10.6,
+    "prodCode": "3ARG16"
+  },
+  {
+    "season": 3,
+    "episode": 19,
+    "overall": 67,
+    "title": "Election Day",
+    "director": "Bryan Cranston",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2012-04-11",
+    "usViewers": 10.35,
+    "prodCode": "3ARG20"
+  },
+  {
+    "season": 3,
+    "episode": 20,
+    "overall": 68,
+    "title": "The Last Walt",
+    "director": "Michael Spiller",
+    "writers": [
+      "Dan O'Shannon",
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2012-04-18",
+    "usViewers": 10.21,
+    "prodCode": "3ARG21"
+  },
+  {
+    "season": 3,
+    "episode": 21,
+    "overall": 69,
+    "title": "Planes, Trains and Cars",
+    "director": "Michael Spiller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2012-05-02",
+    "usViewers": 10.06,
+    "prodCode": "3ARG18"
+  },
+  {
+    "season": 3,
+    "episode": 22,
+    "overall": 70,
+    "title": "Disneyland",
+    "director": "James Bagdonas",
+    "writers": [
+      "Cindy Chupack"
+    ],
+    "airDate": "2012-05-09",
+    "usViewers": 10.58,
+    "prodCode": "3ARG22"
+  },
+  {
+    "season": 3,
+    "episode": 23,
+    "overall": 71,
+    "title": "Tableau Vivant",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Elaine Ko",
+      "Jeffrey Richman",
+      "Bill Wrubel"
+    ],
+    "airDate": "2012-05-16",
+    "usViewers": 9.36,
+    "prodCode": "3ARG23"
+  },
+  {
+    "season": 3,
+    "episode": 24,
+    "overall": 72,
+    "title": "Baby on Board",
+    "director": "Steven Levitan",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2012-05-23",
+    "usViewers": 10.07,
+    "prodCode": "3ARG24"
+  },
+  {
+    "season": 4,
+    "episode": 1,
+    "overall": 73,
+    "title": "Bringing Up Baby",
+    "director": "Steven Levitan",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2012-09-26",
+    "usViewers": 14.44,
+    "prodCode": "4ARG01"
+  },
+  {
+    "season": 4,
+    "episode": 2,
+    "overall": 74,
+    "title": "Schooled",
+    "director": "Jeff Melman",
+    "writers": [
+      "Steven Levitan",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2012-10-10",
+    "usViewers": 12.08,
+    "prodCode": "4ARG03"
+  },
+  {
+    "season": 4,
+    "episode": 3,
+    "overall": 75,
+    "title": "Snip",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2012-10-10",
+    "usViewers": 12.31,
+    "prodCode": "4ARG02"
+  },
+  {
+    "season": 4,
+    "episode": 4,
+    "overall": 76,
+    "title": "The Butler's Escape",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2012-10-17",
+    "usViewers": 12.28,
+    "prodCode": "4ARG04"
+  },
+  {
+    "season": 4,
+    "episode": 5,
+    "overall": 77,
+    "title": "Open House of Horrors",
+    "director": "James Bagdonas",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2012-10-24",
+    "usViewers": 12.52,
+    "prodCode": "4ARG06"
+  },
+  {
+    "season": 4,
+    "episode": 6,
+    "overall": 78,
+    "title": "Yard Sale",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2012-10-31",
+    "usViewers": 10.62,
+    "prodCode": "4ARG05"
+  },
+  {
+    "season": 4,
+    "episode": 7,
+    "overall": 79,
+    "title": "Arrested",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Becky Mann",
+      "Audra Sielaff"
+    ],
+    "airDate": "2012-11-07",
+    "usViewers": 12.43,
+    "prodCode": "4ARG07"
+  },
+  {
+    "season": 4,
+    "episode": 8,
+    "overall": 80,
+    "title": "Mistery Date",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2012-11-14",
+    "usViewers": 11.89,
+    "prodCode": "4ARG08"
+  },
+  {
+    "season": 4,
+    "episode": 9,
+    "overall": 81,
+    "title": "When a Tree Falls",
+    "director": "Steven Levitan",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2012-11-28",
+    "usViewers": 12.01,
+    "prodCode": "4ARG09"
+  },
+  {
+    "season": 4,
+    "episode": 10,
+    "overall": 82,
+    "title": "Diamond in the Rough",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Dan O'Shannon",
+      "Becky Mann",
+      "Audra Sielaff"
+    ],
+    "airDate": "2012-12-12",
+    "usViewers": 10.94,
+    "prodCode": "4ARG11"
+  },
+  {
+    "season": 4,
+    "episode": 11,
+    "overall": 83,
+    "title": "New Year's Eve",
+    "director": "Fred Goss",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2013-01-09",
+    "usViewers": 12.04,
+    "prodCode": "4ARG13"
+  },
+  {
+    "season": 4,
+    "episode": 12,
+    "overall": 84,
+    "title": "Party Crasher",
+    "director": "Fred Savage",
+    "writers": [
+      "Danny Zuker",
+      "Christopher Lloyd"
+    ],
+    "airDate": "2013-01-16",
+    "usViewers": 11.01,
+    "prodCode": "4ARG10"
+  },
+  {
+    "season": 4,
+    "episode": 13,
+    "overall": 85,
+    "title": "Fulgencio",
+    "director": "Lev L. Spiro",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2013-01-23",
+    "usViewers": 10.83,
+    "prodCode": "4ARG12"
+  },
+  {
+    "season": 4,
+    "episode": 14,
+    "overall": 86,
+    "title": "A Slight at the Opera",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2013-02-06",
+    "usViewers": 9.83,
+    "prodCode": "4ARG14"
+  },
+  {
+    "season": 4,
+    "episode": 15,
+    "overall": 87,
+    "title": "Heart Broken",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2013-02-13",
+    "usViewers": 10.05,
+    "prodCode": "4ARG18"
+  },
+  {
+    "season": 4,
+    "episode": 16,
+    "overall": 88,
+    "title": "Bad Hair Day",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2013-02-20",
+    "usViewers": 10.62,
+    "prodCode": "4ARG16"
+  },
+  {
+    "season": 4,
+    "episode": 17,
+    "overall": 89,
+    "title": "Best Men",
+    "director": "Steven Levitan",
+    "writers": [
+      "Dan O'Shannon",
+      "Abraham Higginbotham",
+      "Bianca Douglas"
+    ],
+    "airDate": "2013-02-27",
+    "usViewers": 10.53,
+    "prodCode": "4ARG15"
+  },
+  {
+    "season": 4,
+    "episode": 18,
+    "overall": 90,
+    "title": "The Wow Factor",
+    "director": "Steven Levitan",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2013-03-27",
+    "usViewers": 9.09,
+    "prodCode": "4ARG17"
+  },
+  {
+    "season": 4,
+    "episode": 19,
+    "overall": 91,
+    "title": "The Future Dunphys",
+    "director": "Ryan Case",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2013-04-03",
+    "usViewers": 10.88,
+    "prodCode": "4ARG20"
+  },
+  {
+    "season": 4,
+    "episode": 20,
+    "overall": 92,
+    "title": "Flip Flop",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Jeffrey Richman",
+      "Bill Wrubel"
+    ],
+    "airDate": "2013-04-10",
+    "usViewers": 10.38,
+    "prodCode": "4ARG19"
+  },
+  {
+    "season": 4,
+    "episode": 21,
+    "overall": 93,
+    "title": "Career Day",
+    "director": "Jim Hensz",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2013-05-01",
+    "usViewers": 9.64,
+    "prodCode": "4ARG21"
+  },
+  {
+    "season": 4,
+    "episode": 22,
+    "overall": 94,
+    "title": "My Hero",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2013-05-08",
+    "usViewers": 9.02,
+    "prodCode": "4ARG22"
+  },
+  {
+    "season": 4,
+    "episode": 23,
+    "overall": 95,
+    "title": "Games People Play",
+    "director": "Alisa Statman",
+    "writers": [
+      "Ben Karlin",
+      "Danny Zuker"
+    ],
+    "airDate": "2013-05-15",
+    "usViewers": 10.03,
+    "prodCode": "4ARG24"
+  },
+  {
+    "season": 4,
+    "episode": 24,
+    "overall": 96,
+    "title": "Goodnight Gracie",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2013-05-22",
+    "usViewers": 10.01,
+    "prodCode": "4ARG23"
+  },
+  {
+    "season": 5,
+    "episode": 1,
+    "overall": 97,
+    "title": "Suddenly, Last Summer",
+    "director": "James Bagdonas",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2013-09-25",
+    "usViewers": 11.71,
+    "prodCode": "5ARG01"
+  },
+  {
+    "season": 5,
+    "episode": 2,
+    "overall": 98,
+    "title": "First Days",
+    "director": "Steven Levitan",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2013-09-25",
+    "usViewers": 11.65,
+    "prodCode": "5ARG02"
+  },
+  {
+    "season": 5,
+    "episode": 3,
+    "overall": 99,
+    "title": "Larry's Wife",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2013-10-02",
+    "usViewers": 11.12,
+    "prodCode": "5ARG05"
+  },
+  {
+    "season": 5,
+    "episode": 4,
+    "overall": 100,
+    "title": "Farm Strong",
+    "director": "Alisa Statman",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2013-10-09",
+    "usViewers": 10.64,
+    "prodCode": "5ARG04"
+  },
+  {
+    "season": 5,
+    "episode": 5,
+    "overall": 101,
+    "title": "The Late Show",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2013-10-16",
+    "usViewers": 10.94,
+    "prodCode": "5ARG06"
+  },
+  {
+    "season": 5,
+    "episode": 6,
+    "overall": 102,
+    "title": "The Help",
+    "director": "Jim Hensz",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2013-10-23",
+    "usViewers": 10.32,
+    "prodCode": "5ARG07"
+  },
+  {
+    "season": 5,
+    "episode": 7,
+    "overall": 103,
+    "title": "A Fair to Remember",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Emily Spivey"
+    ],
+    "airDate": "2013-11-13",
+    "usViewers": 10.75,
+    "prodCode": "5ARG09"
+  },
+  {
+    "season": 5,
+    "episode": 8,
+    "overall": 104,
+    "title": "ClosetCon '13",
+    "director": "Fred Savage",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2013-11-20",
+    "usViewers": 10.19,
+    "prodCode": "5ARG08"
+  },
+  {
+    "season": 5,
+    "episode": 9,
+    "overall": 105,
+    "title": "The Big Game",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2013-12-04",
+    "usViewers": 9.47,
+    "prodCode": "5ARG03"
+  },
+  {
+    "season": 5,
+    "episode": 10,
+    "overall": 106,
+    "title": "The Old Man & the Tree",
+    "director": "Bryan Cranston",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2013-12-11",
+    "usViewers": 10.61,
+    "prodCode": "5ARG10"
+  },
+  {
+    "season": 5,
+    "episode": 11,
+    "overall": 107,
+    "title": "And One to Grow On",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2014-01-08",
+    "usViewers": 9.51,
+    "prodCode": "5ARG12"
+  },
+  {
+    "season": 5,
+    "episode": 12,
+    "overall": 108,
+    "title": "Under Pressure",
+    "director": "James Bagdonas",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2014-01-15",
+    "usViewers": 9.14,
+    "prodCode": "5ARG11"
+  },
+  {
+    "season": 5,
+    "episode": 13,
+    "overall": 109,
+    "title": "Three Dinners",
+    "director": "Steven Levitan",
+    "writers": [
+      "Abraham Higginbotham",
+      "Steven Levitan",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2014-01-22",
+    "usViewers": 9.59,
+    "prodCode": "5ARG15"
+  },
+  {
+    "season": 5,
+    "episode": 14,
+    "overall": 110,
+    "title": "iSpy",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2014-02-05",
+    "usViewers": 9.87,
+    "prodCode": "5ARG13"
+  },
+  {
+    "season": 5,
+    "episode": 15,
+    "overall": 111,
+    "title": "The Feud",
+    "director": "Ryan Case",
+    "writers": [
+      "Christopher Lloyd",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2014-02-26",
+    "usViewers": 8.52,
+    "prodCode": "5ARG14"
+  },
+  {
+    "season": 5,
+    "episode": 16,
+    "overall": 112,
+    "title": "Spring-a-Ding-Fling",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Ben Karlin"
+    ],
+    "airDate": "2014-03-05",
+    "usViewers": 9.22,
+    "prodCode": "5ARG16"
+  },
+  {
+    "season": 5,
+    "episode": 17,
+    "overall": 113,
+    "title": "Other People's Children",
+    "director": "Jim Hensz",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2014-03-12",
+    "usViewers": 9.39,
+    "prodCode": "5ARG17"
+  },
+  {
+    "season": 5,
+    "episode": 18,
+    "overall": 114,
+    "title": "Las Vegas",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Bill Wrubel"
+    ],
+    "airDate": "2014-03-26",
+    "usViewers": 10.09,
+    "prodCode": "5ARG18"
+  },
+  {
+    "season": 5,
+    "episode": 19,
+    "overall": 115,
+    "title": "A Hard Jay's Night",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Megan Ganz",
+      "Ben Karlin"
+    ],
+    "airDate": "2014-04-02",
+    "usViewers": 9,
+    "prodCode": "5ARG20"
+  },
+  {
+    "season": 5,
+    "episode": 20,
+    "overall": 116,
+    "title": "Australia",
+    "director": "Steven Levitan",
+    "writers": [
+      "Elaine Ko",
+      "Danny Zuker"
+    ],
+    "airDate": "2014-04-23",
+    "usViewers": 9.59,
+    "prodCode": "5ARG21"
+  },
+  {
+    "season": 5,
+    "episode": 21,
+    "overall": 117,
+    "title": "Sleeper",
+    "director": "Ryan Case",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Bill Wrubel"
+    ],
+    "airDate": "2014-04-30",
+    "usViewers": 8.39,
+    "prodCode": "5ARG22"
+  },
+  {
+    "season": 5,
+    "episode": 22,
+    "overall": 118,
+    "title": "Message Received",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2014-05-07",
+    "usViewers": 8.55,
+    "prodCode": "5ARG19"
+  },
+  {
+    "season": 5,
+    "episode": 23,
+    "overall": 119,
+    "title": "The Wedding (Part 1)",
+    "director": "Steven Levitan",
+    "writers": [
+      "Abraham Higginbotham",
+      "Ben Karlin",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2014-05-14",
+    "usViewers": 9.08,
+    "prodCode": "5ARG23"
+  },
+  {
+    "season": 5,
+    "episode": 24,
+    "overall": 120,
+    "title": "The Wedding (Part 2)",
+    "director": "Alisa Statman",
+    "writers": [
+      "Megan Ganz",
+      "Christopher Lloyd",
+      "Dan O'Shannon"
+    ],
+    "airDate": "2014-05-14",
+    "usViewers": 10.45,
+    "prodCode": "5ARG24"
+  },
+  {
+    "season": 6,
+    "episode": 1,
+    "overall": 121,
+    "title": "The Long Honeymoon",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2014-09-24",
+    "usViewers": 11.38,
+    "prodCode": "6ARG01"
+  },
+  {
+    "season": 6,
+    "episode": 2,
+    "overall": 122,
+    "title": "Do Not Push",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2014-10-01",
+    "usViewers": 10.56,
+    "prodCode": "6ARG02"
+  },
+  {
+    "season": 6,
+    "episode": 3,
+    "overall": 123,
+    "title": "The Cold",
+    "director": "Jim Hensz",
+    "writers": [
+      "Rick Wiener",
+      "Kenny Schwartz"
+    ],
+    "airDate": "2014-10-08",
+    "usViewers": 10.3,
+    "prodCode": "6ARG03"
+  },
+  {
+    "season": 6,
+    "episode": 4,
+    "overall": 124,
+    "title": "Marco Polo",
+    "director": "Fred Savage",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2014-10-15",
+    "usViewers": 9.71,
+    "prodCode": "6ARG05"
+  },
+  {
+    "season": 6,
+    "episode": 5,
+    "overall": 125,
+    "title": "Won't You Be Our Neighbor",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2014-10-22",
+    "usViewers": 10.16,
+    "prodCode": "6ARG04"
+  },
+  {
+    "season": 6,
+    "episode": 6,
+    "overall": 126,
+    "title": "Halloween 3: AwesomeLand",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2014-10-29",
+    "usViewers": 9.92,
+    "prodCode": "6ARG06"
+  },
+  {
+    "season": 6,
+    "episode": 7,
+    "overall": 127,
+    "title": "Queer Eyes, Full Hearts",
+    "director": "Jason Winer",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2014-11-12",
+    "usViewers": 9.83,
+    "prodCode": "6ARG08"
+  },
+  {
+    "season": 6,
+    "episode": 8,
+    "overall": 128,
+    "title": "Three Turkeys",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2014-11-19",
+    "usViewers": 10.88,
+    "prodCode": "6ARG09"
+  },
+  {
+    "season": 6,
+    "episode": 9,
+    "overall": 129,
+    "title": "Strangers in the Night",
+    "director": "Fred Savage",
+    "writers": [
+      "Chuck Tatham"
+    ],
+    "airDate": "2014-12-03",
+    "usViewers": 9.02,
+    "prodCode": "6ARG07"
+  },
+  {
+    "season": 6,
+    "episode": 10,
+    "overall": 130,
+    "title": "Haley's 21st Birthday",
+    "director": "Alisa Statman",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2014-12-10",
+    "usViewers": 9.69,
+    "prodCode": "6ARG10"
+  },
+  {
+    "season": 6,
+    "episode": 11,
+    "overall": 131,
+    "title": "The Day We Almost Died",
+    "director": "James Bagdonas",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2015-01-07",
+    "usViewers": 9.29,
+    "prodCode": "6ARG13"
+  },
+  {
+    "season": 6,
+    "episode": 12,
+    "overall": 132,
+    "title": "The Big Guns",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2015-01-14",
+    "usViewers": 9.44,
+    "prodCode": "6ARG14"
+  },
+  {
+    "season": 6,
+    "episode": 13,
+    "overall": 133,
+    "title": "Rash Decisions",
+    "director": "Jim Hensz",
+    "writers": [
+      "Daisy Gardner",
+      "Anthony Lombardo",
+      "Clint McCray"
+    ],
+    "airDate": "2015-02-04",
+    "usViewers": 9.87,
+    "prodCode": "6ARG16"
+  },
+  {
+    "season": 6,
+    "episode": 14,
+    "overall": 134,
+    "title": "Valentine's Day 4: Twisted Sister",
+    "director": "Fred Savage",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2015-02-11",
+    "usViewers": 9.77,
+    "prodCode": "6ARG15"
+  },
+  {
+    "season": 6,
+    "episode": 15,
+    "overall": 135,
+    "title": "Fight or Flight",
+    "director": "Steven Levitan",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2015-02-18",
+    "usViewers": 8.8,
+    "prodCode": "6ARG18"
+  },
+  {
+    "season": 6,
+    "episode": 16,
+    "overall": 136,
+    "title": "Connection Lost",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan",
+      "Megan Ganz"
+    ],
+    "airDate": "2015-02-25",
+    "usViewers": 9.32,
+    "prodCode": "6ARG12"
+  },
+  {
+    "season": 6,
+    "episode": 17,
+    "overall": 137,
+    "title": "Closet? You'll Love It!",
+    "director": "Ryan Case",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2015-03-04",
+    "usViewers": 9.61,
+    "prodCode": "6ARG11"
+  },
+  {
+    "season": 6,
+    "episode": 18,
+    "overall": 138,
+    "title": "Spring Break",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2015-03-25",
+    "usViewers": 8.71,
+    "prodCode": "6ARG17"
+  },
+  {
+    "season": 6,
+    "episode": 19,
+    "overall": 139,
+    "title": "Grill, Interrupted",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2015-04-01",
+    "usViewers": 9.43,
+    "prodCode": "6ARG21"
+  },
+  {
+    "season": 6,
+    "episode": 20,
+    "overall": 140,
+    "title": "Knock 'Em Down",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Rick Wiener",
+      "Kenny Schwartz"
+    ],
+    "airDate": "2015-04-22",
+    "usViewers": 8.85,
+    "prodCode": "6ARG20"
+  },
+  {
+    "season": 6,
+    "episode": 21,
+    "overall": 141,
+    "title": "Integrity",
+    "director": "Chris Koch",
+    "writers": [
+      "Stephen Lloyd",
+      "Chuck Tatham"
+    ],
+    "airDate": "2015-04-29",
+    "usViewers": 8,
+    "prodCode": "6ARG19"
+  },
+  {
+    "season": 6,
+    "episode": 22,
+    "overall": 142,
+    "title": "Patriot Games",
+    "director": "Alisa Statman",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2015-05-06",
+    "usViewers": 8.57,
+    "prodCode": "6ARG22"
+  },
+  {
+    "season": 6,
+    "episode": 23,
+    "overall": 143,
+    "title": "Crying Out Loud",
+    "director": "Ryan Case",
+    "writers": [
+      "Megan Ganz",
+      "Stephen Lloyd",
+      "Chuck Tatham"
+    ],
+    "airDate": "2015-05-13",
+    "usViewers": 8.13,
+    "prodCode": "6ARG23"
+  },
+  {
+    "season": 6,
+    "episode": 24,
+    "overall": 144,
+    "title": "American Skyper",
+    "director": "Steven Levitan",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2015-05-20",
+    "usViewers": 7.2,
+    "prodCode": "6ARG24"
+  },
+  {
+    "season": 7,
+    "episode": 1,
+    "overall": 145,
+    "title": "Summer Lovin'",
+    "director": "Jim Hensz",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2015-09-23",
+    "usViewers": 9.46,
+    "prodCode": "7ARG01"
+  },
+  {
+    "season": 7,
+    "episode": 2,
+    "overall": 146,
+    "title": "The Day Alex Left for College",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2015-09-30",
+    "usViewers": 8.72,
+    "prodCode": "7ARG02"
+  },
+  {
+    "season": 7,
+    "episode": 3,
+    "overall": 147,
+    "title": "The Closet Case",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2015-10-07",
+    "usViewers": 7.99,
+    "prodCode": "7ARG03"
+  },
+  {
+    "season": 7,
+    "episode": 4,
+    "overall": 148,
+    "title": "She Crazy",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2015-10-14",
+    "usViewers": 7.88,
+    "prodCode": "7ARG04"
+  },
+  {
+    "season": 7,
+    "episode": 5,
+    "overall": 149,
+    "title": "The Verdict",
+    "director": "Alisa Statman",
+    "writers": [
+      "Chuck Tatham"
+    ],
+    "airDate": "2015-10-21",
+    "usViewers": 7.8,
+    "prodCode": "7ARG05"
+  },
+  {
+    "season": 7,
+    "episode": 6,
+    "overall": 150,
+    "title": "The More You Ignore Me",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2015-11-11",
+    "usViewers": 8.15,
+    "prodCode": "7ARG06"
+  },
+  {
+    "season": 7,
+    "episode": 7,
+    "overall": 151,
+    "title": "Phil's Sexy, Sexy House",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2015-11-18",
+    "usViewers": 8.38,
+    "prodCode": "7ARG08"
+  },
+  {
+    "season": 7,
+    "episode": 8,
+    "overall": 152,
+    "title": "Clean Out Your Junk Drawer",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2015-12-02",
+    "usViewers": 7.35,
+    "prodCode": "7ARG07"
+  },
+  {
+    "season": 7,
+    "episode": 9,
+    "overall": 153,
+    "title": "White Christmas",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Andy Gordon",
+      "Jon Pollack"
+    ],
+    "airDate": "2015-12-09",
+    "usViewers": 8.2,
+    "prodCode": "7ARG11"
+  },
+  {
+    "season": 7,
+    "episode": 10,
+    "overall": 154,
+    "title": "Playdates",
+    "director": "Claire Scanlon",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2016-01-06",
+    "usViewers": 8.35,
+    "prodCode": "7ARG09"
+  },
+  {
+    "season": 7,
+    "episode": 11,
+    "overall": 155,
+    "title": "Spread Your Wings",
+    "director": "James Bagdonas",
+    "writers": [
+      "Vanessa McCarthy",
+      "Ryan Walls"
+    ],
+    "airDate": "2016-01-13",
+    "usViewers": 8.17,
+    "prodCode": "7ARG10"
+  },
+  {
+    "season": 7,
+    "episode": 12,
+    "overall": 156,
+    "title": "Clean for a Day",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2016-02-10",
+    "usViewers": 7.8,
+    "prodCode": "7ARG13"
+  },
+  {
+    "season": 7,
+    "episode": 13,
+    "overall": 157,
+    "title": "Thunk in the Trunk",
+    "director": "Phil Traill",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2016-02-17",
+    "usViewers": 7.48,
+    "prodCode": "7ARG12"
+  },
+  {
+    "season": 7,
+    "episode": 14,
+    "overall": 158,
+    "title": "The Storm",
+    "director": "Jim Bagdonas",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2016-02-24",
+    "usViewers": 8.1,
+    "prodCode": "7ARG16"
+  },
+  {
+    "season": 7,
+    "episode": 15,
+    "overall": 159,
+    "title": "I Don't Know How She Does It",
+    "director": "Ryan Case",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2016-03-02",
+    "usViewers": 8.22,
+    "prodCode": "7ARG14"
+  },
+  {
+    "season": 7,
+    "episode": 16,
+    "overall": 160,
+    "title": "The Cover-Up",
+    "director": "Jim Hensz",
+    "writers": [
+      "Chuck Tatham"
+    ],
+    "airDate": "2016-03-16",
+    "usViewers": 8.14,
+    "prodCode": "7ARG15"
+  },
+  {
+    "season": 7,
+    "episode": 17,
+    "overall": 161,
+    "title": "Express Yourself",
+    "director": "Alisa Statman",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2016-03-23",
+    "usViewers": 7.69,
+    "prodCode": "7ARG18"
+  },
+  {
+    "season": 7,
+    "episode": 18,
+    "overall": 162,
+    "title": "The Party",
+    "director": "Steven Levitan",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2016-04-06",
+    "usViewers": 7.51,
+    "prodCode": "7ARG17"
+  },
+  {
+    "season": 7,
+    "episode": 19,
+    "overall": 163,
+    "title": "Man Shouldn't Lie",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Andy Gordon"
+    ],
+    "airDate": "2016-04-13",
+    "usViewers": 7.44,
+    "prodCode": "7ARG19"
+  },
+  {
+    "season": 7,
+    "episode": 20,
+    "overall": 164,
+    "title": "Promposal",
+    "director": "Ken Whittingham",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2016-05-04",
+    "usViewers": 7.42,
+    "prodCode": "7ARG20"
+  },
+  {
+    "season": 7,
+    "episode": 21,
+    "overall": 165,
+    "title": "Crazy Train",
+    "director": "Jim Hensz",
+    "writers": [
+      "Jon Pollack",
+      "Ryan Walls"
+    ],
+    "airDate": "2016-05-11",
+    "usViewers": 7.16,
+    "prodCode": "7ARG21"
+  },
+  {
+    "season": 7,
+    "episode": 22,
+    "overall": 166,
+    "title": "Double Click",
+    "director": "Jim Bagdonas",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2016-05-18",
+    "usViewers": 6.79,
+    "prodCode": "7ARG22"
+  },
+  {
+    "season": 8,
+    "episode": 1,
+    "overall": 167,
+    "title": "A Tale of Three Cities",
+    "director": "Chris Koch",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2016-09-21",
+    "usViewers": 8.24,
+    "prodCode": "8ARG01"
+  },
+  {
+    "season": 8,
+    "episode": 2,
+    "overall": 168,
+    "title": "A Stereotypical Day",
+    "director": "Ryan Case",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2016-09-28",
+    "usViewers": 7.41,
+    "prodCode": "8ARG03"
+  },
+  {
+    "season": 8,
+    "episode": 3,
+    "overall": 169,
+    "title": "Blindsided",
+    "director": "Jim Hensz",
+    "writers": [
+      "Christy Stratton",
+      "Danny Zuker"
+    ],
+    "airDate": "2016-10-05",
+    "usViewers": 6.97,
+    "prodCode": "8ARG02"
+  },
+  {
+    "season": 8,
+    "episode": 4,
+    "overall": 170,
+    "title": "Weathering Heights",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2016-10-12",
+    "usViewers": 7.5,
+    "prodCode": "8ARG04"
+  },
+  {
+    "season": 8,
+    "episode": 5,
+    "overall": 171,
+    "title": "Halloween IV: Revenge of Rod Skyhook",
+    "director": "Chris Koch",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2016-10-26",
+    "usViewers": 7.38,
+    "prodCode": "8ARG06"
+  },
+  {
+    "season": 8,
+    "episode": 6,
+    "overall": 172,
+    "title": "Grab It",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2016-11-09",
+    "usViewers": 7.23,
+    "prodCode": "8ARG05"
+  },
+  {
+    "season": 8,
+    "episode": 7,
+    "overall": 173,
+    "title": "Thanksgiving Jamboree",
+    "director": "Steven Levitan",
+    "writers": [
+      "Jon Pollack",
+      "Chuck Tatham"
+    ],
+    "airDate": "2016-11-16",
+    "usViewers": 7.33,
+    "prodCode": "8ARG08"
+  },
+  {
+    "season": 8,
+    "episode": 8,
+    "overall": 174,
+    "title": "The Alliance",
+    "director": "James Bagdonas",
+    "writers": [
+      "Andy Gordon",
+      "Ryan Walls"
+    ],
+    "airDate": "2016-11-30",
+    "usViewers": 6.81,
+    "prodCode": "8ARG09"
+  },
+  {
+    "season": 8,
+    "episode": 9,
+    "overall": 175,
+    "title": "Snow Ball",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Christy Stratton",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2016-12-14",
+    "usViewers": 6.81,
+    "prodCode": "8ARG10"
+  },
+  {
+    "season": 8,
+    "episode": 10,
+    "overall": 176,
+    "title": "Ringmaster Keifth",
+    "director": "Jim Hensz",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2017-01-04",
+    "usViewers": 7.57,
+    "prodCode": "8ARG11"
+  },
+  {
+    "season": 8,
+    "episode": 11,
+    "overall": 177,
+    "title": "Sarge & Pea",
+    "director": "James Bagdonas",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2017-01-11",
+    "usViewers": 7.59,
+    "prodCode": "8ARG07"
+  },
+  {
+    "season": 8,
+    "episode": 12,
+    "overall": 178,
+    "title": "Do You Believe in Magic",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Jon Pollack"
+    ],
+    "airDate": "2017-02-08",
+    "usViewers": 7.34,
+    "prodCode": "8ARG15"
+  },
+  {
+    "season": 8,
+    "episode": 13,
+    "overall": 179,
+    "title": "Do It Yourself",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2017-02-15",
+    "usViewers": 6.92,
+    "prodCode": "8ARG12"
+  },
+  {
+    "season": 8,
+    "episode": 14,
+    "overall": 180,
+    "title": "Heavy Is the Head",
+    "director": "Ken Whittingham",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2017-02-22",
+    "usViewers": 6.65,
+    "prodCode": "8ARG14"
+  },
+  {
+    "season": 8,
+    "episode": 15,
+    "overall": 181,
+    "title": "Finding Fizbo",
+    "director": "James Bagdonas",
+    "writers": [
+      "Abraham Higginbotham",
+      "Chuck Tatham"
+    ],
+    "airDate": "2017-03-01",
+    "usViewers": 6.41,
+    "prodCode": "8ARG16"
+  },
+  {
+    "season": 8,
+    "episode": 16,
+    "overall": 182,
+    "title": "Basketball",
+    "director": "Jim Hensz",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2017-03-08",
+    "usViewers": 6.49,
+    "prodCode": "8ARG13"
+  },
+  {
+    "season": 8,
+    "episode": 17,
+    "overall": 183,
+    "title": "Pig Moon Rising",
+    "director": "Chris Koch",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2017-03-15",
+    "usViewers": 6.12,
+    "prodCode": "8ARG17"
+  },
+  {
+    "season": 8,
+    "episode": 18,
+    "overall": 184,
+    "title": "Five Minutes",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2017-03-29",
+    "usViewers": 6.79,
+    "prodCode": "8ARG18"
+  },
+  {
+    "season": 8,
+    "episode": 19,
+    "overall": 185,
+    "title": "Frank's Wedding",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Andy Gordon"
+    ],
+    "airDate": "2017-04-05",
+    "usViewers": 6.25,
+    "prodCode": "8ARG19"
+  },
+  {
+    "season": 8,
+    "episode": 20,
+    "overall": 186,
+    "title": "All Things Being Equal",
+    "director": "Michelle MacLaren",
+    "writers": [
+      "Christy Stratton",
+      "Ryan Walls"
+    ],
+    "airDate": "2017-05-03",
+    "usViewers": 5.65,
+    "prodCode": "8ARG20"
+  },
+  {
+    "season": 8,
+    "episode": 21,
+    "overall": 187,
+    "title": "Alone Time",
+    "director": "Jim Hensz",
+    "writers": [
+      "Abraham Higginbotham",
+      "Stephen Lloyd",
+      "Danny Zuker"
+    ],
+    "airDate": "2017-05-10",
+    "usViewers": 5.71,
+    "prodCode": "8ARG21"
+  },
+  {
+    "season": 8,
+    "episode": 22,
+    "overall": 188,
+    "title": "The Graduates",
+    "director": "Steven Levitan",
+    "writers": [
+      "Jon Pollack",
+      "Jeffrey Richman",
+      "Chuck Tatham"
+    ],
+    "airDate": "2017-05-17",
+    "usViewers": 6.2,
+    "prodCode": "8ARG22"
+  },
+  {
+    "season": 9,
+    "episode": 1,
+    "overall": 189,
+    "title": "Lake Life",
+    "director": "James Bagdonas",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2017-09-27",
+    "usViewers": 7.01,
+    "prodCode": "9ARG03"
+  },
+  {
+    "season": 9,
+    "episode": 2,
+    "overall": 190,
+    "title": "The Long Goodbye",
+    "director": "Jim Hensz",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2017-10-04",
+    "usViewers": 6.36,
+    "prodCode": "9ARG02"
+  },
+  {
+    "season": 9,
+    "episode": 3,
+    "overall": 191,
+    "title": "Catch of the Day",
+    "director": "Fred Savage",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2017-10-11",
+    "usViewers": 6.27,
+    "prodCode": "9ARG01"
+  },
+  {
+    "season": 9,
+    "episode": 4,
+    "overall": 192,
+    "title": "Sex, Lies and Kickball",
+    "director": "John Riggi",
+    "writers": [
+      "Abraham Higginbotham"
+    ],
+    "airDate": "2017-10-18",
+    "usViewers": 6.22,
+    "prodCode": "9ARG05"
+  },
+  {
+    "season": 9,
+    "episode": 5,
+    "overall": 193,
+    "title": "It's the Great Pumpkin, Phil Dunphy",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jon Pollack"
+    ],
+    "airDate": "2017-10-25",
+    "usViewers": 5.96,
+    "prodCode": "9ARG04"
+  },
+  {
+    "season": 9,
+    "episode": 6,
+    "overall": 194,
+    "title": "Ten Years Later",
+    "director": "Fred Savage",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2017-11-01",
+    "usViewers": 5.51,
+    "prodCode": "9ARG08"
+  },
+  {
+    "season": 9,
+    "episode": 7,
+    "overall": 195,
+    "title": "Winner Winner Turkey Dinner",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2017-11-15",
+    "usViewers": 5.96,
+    "prodCode": "9ARG06"
+  },
+  {
+    "season": 9,
+    "episode": 8,
+    "overall": 196,
+    "title": "Brushes with Celebrity",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2017-11-29",
+    "usViewers": 6.15,
+    "prodCode": "9ARG09"
+  },
+  {
+    "season": 9,
+    "episode": 9,
+    "overall": 197,
+    "title": "Tough Love",
+    "director": "John Riggi",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2017-12-06",
+    "usViewers": 5.81,
+    "prodCode": "9ARG10"
+  },
+  {
+    "season": 9,
+    "episode": 10,
+    "overall": 198,
+    "title": "No Small Feet",
+    "director": "James Bagdonas",
+    "writers": [
+      "Ryan Walls",
+      "Matt Plonsker"
+    ],
+    "airDate": "2017-12-13",
+    "usViewers": 5.89,
+    "prodCode": "9ARG07"
+  },
+  {
+    "season": 9,
+    "episode": 11,
+    "overall": 199,
+    "title": "He Said, She Shed",
+    "director": "Jim Hensz",
+    "writers": [
+      "Jeffrey Richman",
+      "Ryan Walls"
+    ],
+    "airDate": "2018-01-03",
+    "usViewers": 5.9,
+    "prodCode": "9ARG11"
+  },
+  {
+    "season": 9,
+    "episode": 12,
+    "overall": 200,
+    "title": "Dear Beloved Family",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2018-01-10",
+    "usViewers": 5.81,
+    "prodCode": "9ARG12"
+  },
+  {
+    "season": 9,
+    "episode": 13,
+    "overall": 201,
+    "title": "In Your Head",
+    "director": "Steven Levitan",
+    "writers": [
+      "Jack Burditt"
+    ],
+    "airDate": "2018-01-17",
+    "usViewers": 6.24,
+    "prodCode": "9ARG13"
+  },
+  {
+    "season": 9,
+    "episode": 14,
+    "overall": 202,
+    "title": "Written in the Stars",
+    "director": "Jaffar Mahmood",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jon Pollack"
+    ],
+    "airDate": "2018-02-28",
+    "usViewers": 4.96,
+    "prodCode": "9ARG15"
+  },
+  {
+    "season": 9,
+    "episode": 15,
+    "overall": 203,
+    "title": "Spanks for the Memories",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2018-03-07",
+    "usViewers": 5.25,
+    "prodCode": "9ARG14"
+  },
+  {
+    "season": 9,
+    "episode": 16,
+    "overall": 204,
+    "title": "Wine Weekend",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2018-03-21",
+    "usViewers": 5.56,
+    "prodCode": "9ARG16"
+  },
+  {
+    "season": 9,
+    "episode": 17,
+    "overall": 205,
+    "title": "Royal Visit",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Jack Burditt",
+      "Jessica Poter",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2018-03-28",
+    "usViewers": 5.43,
+    "prodCode": "9ARG17"
+  },
+  {
+    "season": 9,
+    "episode": 18,
+    "overall": 206,
+    "title": "Daddy Issues",
+    "director": "Chris Koch",
+    "writers": [
+      "Vali Chandrasekaran",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2018-04-04",
+    "usViewers": 5.61,
+    "prodCode": "9ARG18"
+  },
+  {
+    "season": 9,
+    "episode": 19,
+    "overall": 207,
+    "title": "CHiPs and Salsa",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Bill Wrubel"
+    ],
+    "airDate": "2018-04-11",
+    "usViewers": 4.97,
+    "prodCode": "9ARG19"
+  },
+  {
+    "season": 9,
+    "episode": 20,
+    "overall": 208,
+    "title": "Mother!",
+    "director": "Eric Dean Seaton",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jon Pollack",
+      "Ryan Walls"
+    ],
+    "airDate": "2018-05-02",
+    "usViewers": 4.6,
+    "prodCode": "9ARG20"
+  },
+  {
+    "season": 9,
+    "episode": 21,
+    "overall": 209,
+    "title": "The Escape",
+    "director": "Steven Levitan",
+    "writers": [
+      "Jack Burditt",
+      "Danny Zuker"
+    ],
+    "airDate": "2018-05-09",
+    "usViewers": 4.73,
+    "prodCode": "9ARG21"
+  },
+  {
+    "season": 9,
+    "episode": 22,
+    "overall": 210,
+    "title": "Clash of Swords",
+    "director": "Jim Hensz",
+    "writers": [
+      "Elaine Ko",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2018-05-16",
+    "usViewers": 5.02,
+    "prodCode": "9ARG22"
+  },
+  {
+    "season": 10,
+    "episode": 1,
+    "overall": 211,
+    "title": "I Love a Parade",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2018-09-26",
+    "usViewers": 5.4,
+    "prodCode": "AARG01"
+  },
+  {
+    "season": 10,
+    "episode": 2,
+    "overall": 212,
+    "title": "Kiss and Tell",
+    "director": "Steven Levitan",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jon Pollack"
+    ],
+    "airDate": "2018-10-03",
+    "usViewers": 5.39,
+    "prodCode": "AARG02"
+  },
+  {
+    "season": 10,
+    "episode": 3,
+    "overall": 213,
+    "title": "A Sketchy Area",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2018-10-10",
+    "usViewers": 5.1,
+    "prodCode": "AARG03"
+  },
+  {
+    "season": 10,
+    "episode": 4,
+    "overall": 214,
+    "title": "Torn Between Two Lovers",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jeffrey Richman",
+      "Danny Zuker"
+    ],
+    "airDate": "2018-10-17",
+    "usViewers": 5.03,
+    "prodCode": "AARG04"
+  },
+  {
+    "season": 10,
+    "episode": 5,
+    "overall": 215,
+    "title": "Good Grief",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Vali Chandrasekaran",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2018-10-24",
+    "usViewers": 5.27,
+    "prodCode": "AARG06"
+  },
+  {
+    "season": 10,
+    "episode": 6,
+    "overall": 216,
+    "title": "On the Same Paige",
+    "director": "Ryan Case",
+    "writers": [
+      "Ryan Walls"
+    ],
+    "airDate": "2018-10-31",
+    "usViewers": 5.01,
+    "prodCode": "AARG05"
+  },
+  {
+    "season": 10,
+    "episode": 7,
+    "overall": 217,
+    "title": "Did the Chicken Cross the Road?",
+    "director": "Eric Dean Seaton",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2018-11-07",
+    "usViewers": 5.44,
+    "prodCode": "AARG07"
+  },
+  {
+    "season": 10,
+    "episode": 8,
+    "overall": 218,
+    "title": "Kids These Days",
+    "director": "James Bagdonas",
+    "writers": [
+      "Jon Pollack",
+      "Danny Zuker"
+    ],
+    "airDate": "2018-11-28",
+    "usViewers": 4.85,
+    "prodCode": "AARG08"
+  },
+  {
+    "season": 10,
+    "episode": 9,
+    "overall": 219,
+    "title": "Putting Down Roots",
+    "director": "Kat Coiro",
+    "writers": [
+      "Jack Burditt"
+    ],
+    "airDate": "2018-12-05",
+    "usViewers": 4.87,
+    "prodCode": "AARG10"
+  },
+  {
+    "season": 10,
+    "episode": 10,
+    "overall": 220,
+    "title": "Stuck in a Moment",
+    "director": "Fred Savage",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2018-12-12",
+    "usViewers": 5.69,
+    "prodCode": "AARG09"
+  },
+  {
+    "season": 10,
+    "episode": 11,
+    "overall": 221,
+    "title": "A Moving Day",
+    "director": "Iwona Sapienza",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2019-01-09",
+    "usViewers": 4.82,
+    "prodCode": "AARG12"
+  },
+  {
+    "season": 10,
+    "episode": 12,
+    "overall": 222,
+    "title": "Blasts from the Past",
+    "director": "Fred Savage",
+    "writers": [
+      "Vali Chandrasekaran",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2019-01-16",
+    "usViewers": 4.62,
+    "prodCode": "AARG11"
+  },
+  {
+    "season": 10,
+    "episode": 13,
+    "overall": 223,
+    "title": "Whanex?",
+    "director": "Elaine Ko",
+    "writers": [
+      "Bill Wrubel"
+    ],
+    "airDate": "2019-01-23",
+    "usViewers": 4.5,
+    "prodCode": "AARG13"
+  },
+  {
+    "season": 10,
+    "episode": 14,
+    "overall": 224,
+    "title": "We Need to Talk About Lily",
+    "director": "Abraham Higginbotham",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2019-01-30",
+    "usViewers": 4.92,
+    "prodCode": "AARG14"
+  },
+  {
+    "season": 10,
+    "episode": 15,
+    "overall": 225,
+    "title": "SuperShowerBabyBowl",
+    "director": "Helena Lamb-Weber",
+    "writers": [
+      "Jack Burditt",
+      "Jon Pollack"
+    ],
+    "airDate": "2019-02-20",
+    "usViewers": 4.43,
+    "prodCode": "AARG15"
+  },
+  {
+    "season": 10,
+    "episode": 16,
+    "overall": 226,
+    "title": "Red Alert",
+    "director": "Julie Bowen",
+    "writers": [
+      "Jessica Poter",
+      "Ryan Walls"
+    ],
+    "airDate": "2019-02-27",
+    "usViewers": 4.33,
+    "prodCode": "AARG16"
+  },
+  {
+    "season": 10,
+    "episode": 17,
+    "overall": 227,
+    "title": "The Wild",
+    "director": "James Bagdonas",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2019-03-13",
+    "usViewers": 4.65,
+    "prodCode": "AARG17"
+  },
+  {
+    "season": 10,
+    "episode": 18,
+    "overall": 228,
+    "title": "Stand by Your Man",
+    "director": "Jim Hensz",
+    "writers": [
+      "Jack Burditt",
+      "Bill Wrubel",
+      "Jeffrey Richman"
+    ],
+    "airDate": "2019-03-20",
+    "usViewers": 4.25,
+    "prodCode": "AARG20"
+  },
+  {
+    "season": 10,
+    "episode": 19,
+    "overall": 229,
+    "title": "Yes-Woman",
+    "director": "Fred Savage",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2019-04-03",
+    "usViewers": 4.33,
+    "prodCode": "AARG19"
+  },
+  {
+    "season": 10,
+    "episode": 20,
+    "overall": 230,
+    "title": "Can't Elope",
+    "director": "Jeffrey Walker",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2019-04-10",
+    "usViewers": 4.81,
+    "prodCode": "AARG18"
+  },
+  {
+    "season": 10,
+    "episode": 21,
+    "overall": 231,
+    "title": "Commencement",
+    "director": "Eric Dean Seaton",
+    "writers": [
+      "Vali Chandrasekaran",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2019-05-01",
+    "usViewers": 4.24,
+    "prodCode": "AARG21"
+  },
+  {
+    "season": 10,
+    "episode": 22,
+    "overall": 232,
+    "title": "A Year of Birthdays",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan"
+    ],
+    "airDate": "2019-05-08",
+    "usViewers": 4.41,
+    "prodCode": "AARG22"
+  },
+  {
+    "season": 11,
+    "episode": 1,
+    "overall": 233,
+    "title": "New Kids on the Block",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2019-09-25",
+    "usViewers": 4.09,
+    "prodCode": "BARG01"
+  },
+  {
+    "season": 11,
+    "episode": 2,
+    "overall": 234,
+    "title": "Snapped",
+    "director": "Michael Spiller",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2019-10-02",
+    "usViewers": 4.32,
+    "prodCode": "BARG02"
+  },
+  {
+    "season": 11,
+    "episode": 3,
+    "overall": 235,
+    "title": "Perfect Pairs",
+    "director": "Iwona Sapienza",
+    "writers": [
+      "Stephen Lloyd"
+    ],
+    "airDate": "2019-10-09",
+    "usViewers": 3.95,
+    "prodCode": "BARG04"
+  },
+  {
+    "season": 11,
+    "episode": 4,
+    "overall": 236,
+    "title": "Pool Party",
+    "director": "Abraham Higginbotham",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jon Pollack"
+    ],
+    "airDate": "2019-10-16",
+    "usViewers": 4.21,
+    "prodCode": "BARG03"
+  },
+  {
+    "season": 11,
+    "episode": 5,
+    "overall": 237,
+    "title": "The Last Halloween",
+    "director": "Fred Savage",
+    "writers": [
+      "Danny Zuker"
+    ],
+    "airDate": "2019-10-30",
+    "usViewers": 3.93,
+    "prodCode": "BARG06"
+  },
+  {
+    "season": 11,
+    "episode": 6,
+    "overall": 238,
+    "title": "A Game of Chicken",
+    "director": "Helena Lamb-Weber",
+    "writers": [
+      "Vali Chandrasekaran"
+    ],
+    "airDate": "2019-11-06",
+    "usViewers": 3.95,
+    "prodCode": "BARG05"
+  },
+  {
+    "season": 11,
+    "episode": 7,
+    "overall": 239,
+    "title": "The Last Thanksgiving",
+    "director": "Eric Dean Seaton",
+    "writers": [
+      "Jeffrey Richman"
+    ],
+    "airDate": "2019-11-20",
+    "usViewers": 3.95,
+    "prodCode": "BARG10"
+  },
+  {
+    "season": 11,
+    "episode": 8,
+    "overall": 240,
+    "title": "Tree's a Crowd",
+    "director": "Julie Bowen",
+    "writers": [
+      "Ryan Walls"
+    ],
+    "airDate": "2019-12-04",
+    "usViewers": 3.82,
+    "prodCode": "BARG07"
+  },
+  {
+    "season": 11,
+    "episode": 9,
+    "overall": 241,
+    "title": "The Last Christmas",
+    "director": "Jeff Walker",
+    "writers": [
+      "Abraham Higginbotham",
+      "Jon Pollack"
+    ],
+    "airDate": "2019-12-11",
+    "usViewers": 4.27,
+    "prodCode": "BARG09"
+  },
+  {
+    "season": 11,
+    "episode": 10,
+    "overall": 242,
+    "title": "The Prescott",
+    "director": "Elaine Ko",
+    "writers": [
+      "Elaine Ko"
+    ],
+    "airDate": "2020-01-08",
+    "usViewers": 6.39,
+    "prodCode": "BARG08"
+  },
+  {
+    "season": 11,
+    "episode": 11,
+    "overall": 243,
+    "title": "Legacy",
+    "director": "Jason Z. Kemp",
+    "writers": [
+      "Jack Burditt",
+      "Christopher Lloyd"
+    ],
+    "airDate": "2020-01-15",
+    "usViewers": 3.84,
+    "prodCode": "BARG12"
+  },
+  {
+    "season": 11,
+    "episode": 12,
+    "overall": 244,
+    "title": "Dead on a Rival",
+    "director": "Jason Winer",
+    "writers": [
+      "Jeffrey Richman",
+      "Ryan Walls"
+    ],
+    "airDate": "2020-01-22",
+    "usViewers": 3.5,
+    "prodCode": "BARG13"
+  },
+  {
+    "season": 11,
+    "episode": 13,
+    "overall": 245,
+    "title": "Paris",
+    "director": "James Bagdonas",
+    "writers": [
+      "Paul Corrigan",
+      "Brad Walsh"
+    ],
+    "airDate": "2020-02-12",
+    "usViewers": 3.73,
+    "prodCode": "BARG11"
+  },
+  {
+    "season": 11,
+    "episode": 14,
+    "overall": 246,
+    "title": "Spuds",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Vali Chandrasekaran",
+      "Stephen Lloyd"
+    ],
+    "airDate": "2020-02-19",
+    "usViewers": 3.28,
+    "prodCode": "BARG14"
+  },
+  {
+    "season": 11,
+    "episode": 15,
+    "overall": 247,
+    "title": "Baby Steps",
+    "director": "Trey Clinesmith",
+    "writers": [
+      "Steven Levitan",
+      "Morgan Murphy",
+      "Abraham Higginbotham",
+      "Jon Pollack"
+    ],
+    "airDate": "2020-03-18",
+    "usViewers": 4.33,
+    "prodCode": "BARG15"
+  },
+  {
+    "season": 11,
+    "episode": 16,
+    "overall": 248,
+    "title": "I'm Going to Miss This",
+    "director": "Fred Savage",
+    "writers": [
+      "Jack Burditt",
+      "Danny Zuker"
+    ],
+    "airDate": "2020-04-01",
+    "usViewers": 4.33,
+    "prodCode": "BARG16"
+  },
+  {
+    "season": 11,
+    "episode": 17,
+    "overall": 249,
+    "title": "Finale (Part 1)",
+    "director": "Steven Levitan",
+    "writers": [
+      "Steven Levitan",
+      "Abraham Higginbotham",
+      "Jeffrey Richman",
+      "Stephen Lloyd",
+      "Jon Pollack",
+      "Morgan Murphy",
+      "Ryan Walls"
+    ],
+    "airDate": "2020-04-08",
+    "usViewers": 7.37,
+    "prodCode": "BARG17"
+  },
+  {
+    "season": 11,
+    "episode": 18,
+    "overall": 250,
+    "title": "Finale (Part 2)",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Christopher Lloyd",
+      "Paul Corrigan",
+      "Brad Walsh",
+      "Danny Zuker",
+      "Elaine Ko",
+      "Vali Chandrasekaran",
+      "Jack Burditt"
+    ],
+    "airDate": "2020-04-08",
+    "usViewers": 7.37,
+    "prodCode": "BARG18"
+  }
+]
