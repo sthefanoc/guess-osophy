@@ -204,6 +204,10 @@ function readEpisode(fileName) {
   }
   const transcript = parseTranscript(raw);
   if (looksLikePlainSubtitles(raw, transcript.length)) {
+    console.log(
+      `ℹ︎ ${fileName}: read as subtitles (only ${transcript.length} "Name:" lines). ` +
+        'Hard-wrapped transcripts should be unwrapped to one line per speech.',
+    );
     return { lines: parsePlainSubtitles(raw), isSubtitle: true };
   }
   return { lines: transcript, isSubtitle: false };

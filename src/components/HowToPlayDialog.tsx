@@ -79,6 +79,7 @@ export function HowToPlayDialog({ isOpen, onClose }: HowToPlayDialogProps) {
                 <strong>Bonus Round — Guess who said that line:</strong> Whether you
                 solve the episode or run out of tries, pick which member of the
                 Pritchett-Dunphy-Tucker clan (or guest star) spoke the opening line!
+                {hasSubtitles && ' (Only on takes with speaker names.)'}
               </li>
               <li>
                 <strong>Track dual streaks &amp; share:</strong> Your{' '}

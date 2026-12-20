@@ -9,6 +9,8 @@
 
 /** A gap this long between two cues is treated as a scene change ("Cut To"). */
 export const SCENE_GAP_MS = 8_000;
+/** A pause this long between cues ends the utterance even without punctuation. */
+export const UTTERANCE_GAP_MS = 1_500;
 /** Merged utterances longer than this are flushed even without end punctuation. */
 const MAX_UTTERANCE_CHARS = 280;
 
@@ -68,7 +70,8 @@ export function splitSentences(text) {
 /**
  * Joins cue pieces into whole utterances: a piece continues the previous one
  * unless the previous one ended a sentence, the piece starts with a speaker
- * dash, the gap is a scene change, or the utterance is already long.
+ * dash, there was a pause (1.5 s; 8 s is a scene change), or the utterance is
+ * already long.
  */
 function mergePieces(pieces) {
   const lines = [];
@@ -82,9 +85,13 @@ function mergePieces(pieces) {
   };
 
   for (const piece of pieces) {
-    if (piece.startMs !== undefined && lastEndMs !== null && piece.startMs - lastEndMs >= SCENE_GAP_MS) {
+    const gapMs =
+      piece.startMs !== undefined && lastEndMs !== null ? piece.startMs - lastEndMs : 0;
+    if (gapMs >= SCENE_GAP_MS) {
       flush();
       if (lines.length > 0) scene++;
+    } else if (gapMs >= UTTERANCE_GAP_MS) {
+      flush();
     }
     if (piece.endMs !== undefined) lastEndMs = piece.endMs;
 

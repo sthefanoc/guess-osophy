@@ -68,4 +68,24 @@ describe('subtitle parsing', () => {
     expect(looksLikePlainSubtitles('Hello.\nHi there.\nHow are you?\n', 0)).toBe(true);
     expect(looksLikePlainSubtitles('Phil: Hi.\nClaire: Hello.\n', 2)).toBe(false);
   });
+
+  it('breaks unpunctuated cues on a pause so speakers are not merged', () => {
+    const cues = `1
+00:00:01,000 --> 00:00:02,000
+Wait for it
+
+2
+00:00:04,000 --> 00:00:05,000
+What are you doing?
+
+3
+00:00:05,200 --> 00:00:06,000
+I'm still
+`;
+    expect(parseTimedSubtitles(cues + '\n4\n00:00:06,100 --> 00:00:07,000\ntalking here.\n')).toEqual([
+      ['', 'Wait for it', 0],
+      ['', 'What are you doing?', 0],
+      ['', "I'm still talking here.", 0],
+    ]);
+  });
 });
