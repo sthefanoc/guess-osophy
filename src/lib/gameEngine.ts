@@ -17,6 +17,7 @@ export function createInitialGameState(puzzle: DailyPuzzle): DailyGameState {
   return {
     dateKey: puzzle.dateKey,
     puzzleNumber: puzzle.puzzleNumber,
+    ...(puzzle.puzzleId !== undefined ? { puzzleId: puzzle.puzzleId } : {}),
     beforeCount: 0,
     afterCount: 0,
     speakerOrder: startLine ? [startLine.speaker] : [],
@@ -26,6 +27,16 @@ export function createInitialGameState(puzzle: DailyPuzzle): DailyGameState {
     bonusCorrect: null,
     completedAt: null,
   };
+}
+
+/** True when saved progress belongs to this exact puzzle (same day and same quote). */
+export function isSavedStateForPuzzle(
+  state: DailyGameState,
+  puzzle: DailyPuzzle,
+): boolean {
+  if (state.puzzleNumber !== puzzle.puzzleNumber) return false;
+  if (state.puzzleId === undefined || puzzle.puzzleId === undefined) return true;
+  return state.puzzleId === puzzle.puzzleId;
 }
 
 export function isBonusRoundPending(state: DailyGameState): boolean {

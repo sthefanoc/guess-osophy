@@ -13,8 +13,10 @@ export interface EpisodeMeta {
 }
 
 export interface DatasetInfo {
-  /** Stable identifier for the transcript build; namespaces local progress. */
+  /** Stable namespace for saved progress: 'sample' or 'mf'. */
   id: string;
+  /** Content hash of the transcript build, used to cache-bust data files. */
+  version: string;
   /** True while the app runs on placeholder sample transcripts. */
   isSample: boolean;
   episodesWithTranscripts: number;
@@ -31,6 +33,8 @@ export interface TranscriptLine {
 
 export interface DailyPuzzle {
   puzzleNumber: number;
+  /** Packed schedule entry (season/episode/line) identifying the exact quote. */
+  puzzleId?: number;
   dateKey: string;
   season: number;
   episode: number;
@@ -54,6 +58,8 @@ export type GameStatus = 'playing' | 'won' | 'lost';
 export interface DailyGameState {
   dateKey: string;
   puzzleNumber: number;
+  /** Quote this progress belongs to; saved progress is discarded if the quote changes. */
+  puzzleId?: number;
   beforeCount: number;
   afterCount: number;
   speakerOrder: string[];

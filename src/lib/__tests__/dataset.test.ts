@@ -19,8 +19,9 @@ describe('bundled dataset & episode catalog', () => {
     }
   });
 
-  it('describes the transcript build with an id used to namespace local progress', () => {
-    expect(DATASET_INFO.id).toMatch(/^(sample|mf)-[0-9a-f]{10}$/);
+  it('describes the transcript build with a stable progress namespace and a cache-busting version', () => {
+    expect(['sample', 'mf']).toContain(DATASET_INFO.id);
+    expect(DATASET_INFO.version).toMatch(/^[0-9a-f]{10}$/);
     expect(DATASET_INFO.puzzleCandidates).toBeGreaterThan(0);
   });
 });

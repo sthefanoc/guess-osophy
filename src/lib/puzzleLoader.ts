@@ -1,5 +1,6 @@
 import episodesData from '../data/episode-catalog.json';
 import type { DailyPuzzle, EpisodeMeta, TranscriptLine } from '../types/game';
+import { DATASET_INFO } from './dataset';
 import { getDailyScheduleSlot } from './dateUtils';
 
 export const ALL_EPISODES: EpisodeMeta[] = episodesData as EpisodeMeta[];
@@ -42,7 +43,7 @@ export async function fetchDailyPuzzle(dateKey: string): Promise<DailyPuzzle> {
   const baseUrl = import.meta.env.BASE_URL || '/';
 
   if (!cachedSchedule) {
-    const res = await fetch(`${baseUrl}data/puzzles.json`);
+    const res = await fetch(`${baseUrl}data/puzzles.json?v=${DATASET_INFO.version}`);
     if (!res.ok) {
       throw new Error(`Failed to load daily puzzle schedule (${res.status})`);
     }
@@ -58,7 +59,7 @@ export async function fetchDailyPuzzle(dateKey: string): Promise<DailyPuzzle> {
 
   let seasonData = cachedSeasons.get(season);
   if (!seasonData) {
-    const res = await fetch(`${baseUrl}data/season-${season}.json`);
+    const res = await fetch(`${baseUrl}data/season-${season}.json?v=${DATASET_INFO.version}`);
     if (!res.ok) {
       throw new Error(`Failed to load Season ${season} transcript (${res.status})`);
     }
@@ -85,6 +86,7 @@ export async function fetchDailyPuzzle(dateKey: string): Promise<DailyPuzzle> {
 
   return {
     puzzleNumber,
+    puzzleId: packed,
     dateKey,
     season,
     episode,

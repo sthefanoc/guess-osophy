@@ -93,14 +93,14 @@ const NON_SPEAKERS = new Set([
 ]);
 
 const SCENE_BREAK = /^(?:\[[^\]]*\]|-{3,}|\*{3,}|={3,}|(?:INT|EXT)\.?\s.*|\(?\s*scene\b.*)$/i;
-const SPEAKER_LINE = /^([A-Za-z][A-Za-z .'&/-]{0,40}?)(?:\s*\([^)]*\))?\s*:\s*(.+)$/;
+const SPEAKER_LINE = /^(\p{L}[\p{L}\p{M}\d .'&/#-]{0,40}?)(?:\s*\([^)]*\))?\s*:\s*(.+)$/u;
 
 /** Speaker labels are short and capitalized ("Phil", "Phil & Claire", "Mr. Kim"). */
 function isLikelySpeaker(label) {
   const trimmed = label.trim();
   if (NON_SPEAKERS.has(trimmed.toLowerCase())) return false;
   const words = trimmed.split(/\s+/);
-  return words.length <= 4 && words.every((word) => /^[A-Z&]/.test(word));
+  return words.length <= 4 && words.every((word) => /^(?:\p{Lu}|[&#\d])/u.test(word));
 }
 
 function parseEpisodeCode(fileName) {
@@ -310,7 +310,10 @@ hash.update(JSON.stringify(schedule));
 for (const [season, epMap] of seasonPayloads) {
   hash.update(`${season}:${JSON.stringify(epMap)}`);
 }
-const datasetId = `${isSample ? 'sample' : 'mf'}-${hash.digest('hex').slice(0, 10)}`;
+// `id` is a stable namespace for players' saved progress (only changes when switching
+// between sample and real data); `version` is a content hash used to cache-bust data files.
+const datasetId = isSample ? 'sample' : 'mf';
+const datasetVersion = hash.digest('hex').slice(0, 10);
 
 fs.writeFileSync(path.join(srcDataDir, 'characters.json'), JSON.stringify(characters, null, 2) + '\n');
 
@@ -322,6 +325,7 @@ fs.writeFileSync(path.join(publicDataDir, 'puzzles.json'), JSON.stringify(schedu
 
 const info = {
   id: datasetId,
+  version: datasetVersion,
   isSample,
   episodesWithTranscripts,
   totalLines,
@@ -330,6 +334,6 @@ const info = {
 fs.writeFileSync(path.join(srcDataDir, 'dataset-info.json'), JSON.stringify(info, null, 2) + '\n');
 
 console.log(
-  `Built ${isSample ? 'SAMPLE ' : ''}dataset ${datasetId}: ${episodesWithTranscripts} episodes, ` +
+  `Built ${isSample ? 'SAMPLE ' : ''}dataset ${datasetId}@${datasetVersion}: ${episodesWithTranscripts} episodes, ` +
     `${totalLines} lines, ${schedule.length} daily puzzle candidates, ${characters.length} characters.`,
 );

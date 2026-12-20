@@ -7,6 +7,7 @@ import {
   addPreviousLine,
   createInitialGameState,
   isGameFullyCompleted,
+  isSavedStateForPuzzle,
   submitBonusGuess,
   submitGuess,
 } from './lib/gameEngine';
@@ -198,7 +199,7 @@ export function App() {
 
         const savedState = loadDailyState(selectedDateKey);
         const initialState =
-          savedState && savedState.puzzleNumber === loadedPuzzle.puzzleNumber
+          savedState && isSavedStateForPuzzle(savedState, loadedPuzzle)
             ? savedState
             : createInitialGameState(loadedPuzzle);
 

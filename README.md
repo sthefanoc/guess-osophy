@@ -61,7 +61,7 @@ To play with real dialogue:
 
 3. Run `pnpm data:build`. It writes `public/data/*.json`, `src/data/characters.json` and `src/data/dataset-info.json`, and prints a warning for any file it skips.
 
-Speaker labels are normalized: `MITCH` and `Mitch` both become `Mitchell`, and `Cam` becomes `Cameron`. The main cast is always listed first in the autocomplete. Raw transcript files in `transcripts/` are git-ignored; only the generated `public/data` files are committed. Local progress is keyed by the dataset id, so switching from the sample data to real data starts everyone with a clean slate.
+Speaker labels are normalized: `MITCH` and `Mitch` both become `Mitchell`, and `Cam` becomes `Cameron`. The main cast is always listed first in the autocomplete. Raw transcript files in `transcripts/` are git-ignored; only the generated `public/data` files are committed. Saved progress is kept separately for the sample and real datasets, so switching to real data starts everyone fresh. Later rebuilds keep players' stats and streaks. If a day's quote changes, only that day's in-progress game resets. Data files are cache-busted with the build's content hash, so the offline service worker never mixes old and new transcripts.
 
 ## Configuration
 

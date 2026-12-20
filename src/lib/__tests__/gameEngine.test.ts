@@ -10,6 +10,7 @@ import {
   canAddNextLine,
   canAddPreviousLine,
   createInitialGameState,
+  isSavedStateForPuzzle,
   getAnonymizedSpeakerLabel,
   getRevealedLines,
   getTotalLinesRevealed,
@@ -255,5 +256,17 @@ describe('gameEngine', () => {
     expect(buildShareSummary(state, multiQuotedPuzzle).split('\n')[2]).toBe(
       '“"𝘏𝘪" 𝘢𝘯𝘥 "𝘉𝘺𝘦"”',
     );
+  });
+
+  it('only reuses saved progress for the exact same quote', () => {
+    const withId = { ...createMockPuzzle(), puzzleId: 4_090_005 };
+    const saved = createInitialGameState(withId);
+    expect(saved.puzzleId).toBe(4_090_005);
+    expect(isSavedStateForPuzzle(saved, withId)).toBe(true);
+    expect(isSavedStateForPuzzle(saved, { ...withId, puzzleId: 2_010_007 })).toBe(false);
+    expect(isSavedStateForPuzzle(saved, { ...withId, puzzleNumber: 2 })).toBe(false);
+    // Legacy saved state without puzzleId still matches by puzzle number
+    const { puzzleId: _ignored, ...legacy } = saved;
+    expect(isSavedStateForPuzzle(legacy, withId)).toBe(true);
   });
 });
