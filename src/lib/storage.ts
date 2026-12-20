@@ -9,7 +9,7 @@ import {
   addCalendarDays,
   diffCalendarDays,
 } from './dateUtils';
-import { getTotalLinesRevealed } from './gameEngine';
+import { getTotalLinesRevealed, isBonusRoundEnabled } from './gameEngine';
 import { DATASET_INFO } from './dataset';
 
 // Keys are namespaced by dataset so progress made on the sample transcripts
@@ -237,7 +237,16 @@ export function recomputeStatsFromHistory(
       currentStreak = 0;
     }
 
-    if (record.bonusAnswered) {
+    if (record.bonusEnabled === false) {
+      // No bonus round on this take (speaker-less subtitles): carry an unbroken
+      // character streak through the day instead of resetting it.
+      if (
+        lastCharacterWonDateKey !== null &&
+        diffCalendarDays(lastCharacterWonDateKey, dateKey) === 1
+      ) {
+        lastCharacterWonDateKey = dateKey;
+      }
+    } else if (record.bonusAnswered) {
       bonusPlayed += 1;
       if (record.bonusCorrect) {
         bonusWon += 1;
@@ -311,6 +320,7 @@ export function recordCompletedGame(
         season: puzzle.season,
         episode: puzzle.episode,
         bonusAnswered: false,
+        bonusEnabled: isBonusRoundEnabled(state),
         bonusCorrect: null,
         bonusGuess: null,
       },
@@ -358,7 +368,9 @@ export function getArchivePuzzleStatus(
   const savedState = allPuzzleStates[dateKey];
   if (savedState && savedState.puzzleNumber === expectedPuzzleNumber) {
     if (savedState.status !== 'playing') {
-      if (savedState.bonusGuess === null) return 'bonus_pending';
+      if (isBonusRoundEnabled(savedState) && savedState.bonusGuess === null) {
+        return 'bonus_pending';
+      }
       return savedState.status === 'won' ? 'won' : 'lost';
     }
     if (
@@ -372,7 +384,9 @@ export function getArchivePuzzleStatus(
 
   const historyRecord = stats.history[dateKey];
   if (historyRecord && historyRecord.puzzleNumber === expectedPuzzleNumber) {
-    if (historyRecord.bonusAnswered === false) return 'bonus_pending';
+    if (historyRecord.bonusAnswered === false && historyRecord.bonusEnabled !== false) {
+      return 'bonus_pending';
+    }
     return historyRecord.won ? 'won' : 'lost';
   }
 
@@ -381,12 +395,13 @@ export function getArchivePuzzleStatus(
 
 function getStateProgressRank(state: DailyGameState): number {
   if (state.bonusGuess !== null) return 300;
+  if (state.status !== 'playing' && !isBonusRoundEnabled(state)) return 300;
   if (state.status !== 'playing') return 200;
   return state.attempts.length * 10 + state.beforeCount + state.afterCount;
 }
 
 function getHistoryProgressRank(record: CompletedGameRecord): number {
-  return record.bonusAnswered ? 2 : 1;
+  return record.bonusAnswered || record.bonusEnabled === false ? 2 : 1;
 }
 
 /**

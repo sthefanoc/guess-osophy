@@ -7,10 +7,10 @@ A daily *Modern Family* dialogue guessing game inspired by Wordle. It's styled a
 ## Gameplay Rules
 
 - **One daily take:** everyone gets the same line of dialogue each day, drawn from all **11 seasons (250 episodes)** of *Modern Family*.
-- **Reveal the scene:** stuck? Reveal the **previous line** or **next line** from the transcript, up to **5 extra lines** (6 in total).
+- **Reveal the scene:** stuck? Reveal the **previous line** or **next line** from the transcript, up to **5 extra lines** (6 in total). Takes built from subtitles, which have no speaker names, allow **7 extra lines**.
 - **Anonymized speakers:** while you guess, characters show as `SPEAKER A`, `SPEAKER B` and so on. That way names like Phil, Gloria or Manny don't give the season away.
 - **3 attempts:** each guess picks a **season** and an **episode**. The log shows how many lines you used and whether the season and episode were right. Once a guess gets the season right, the form keeps that season selected.
-- **Bonus round, "Guess who said that line":** after the episode round, use the character autocomplete to name who spoke the opening line. It accepts full names and nicknames such as *Mitch*, *Cam* or *Gloria Delgado-Pritchett*.
+- **Bonus round, "Guess who said that line":** after the episode round, use the character autocomplete to name who spoke the opening line. Only takes with speaker names have a bonus round; subtitle takes end after the episode round and don't break your Character Streak. It accepts full names and nicknames such as *Mitch*, *Cam* or *Gloria Delgado-Pritchett*.
 - **Report card, two streaks and sharing:** you get the full episode credits (director, writers, air date, U.S. viewers), an **Episode Streak** and a **Character Streak**, and a Wordle-style report you can share.
 - **Tape vault:** replay any earlier take back to Take `#001` (`2026-01-01`). Progress is saved separately for each date.
 - **Installable PWA and ~9:00 AM reminders:** install the app and opt into a Web Push reminder at about 9:00 AM in your local timezone.
@@ -44,11 +44,11 @@ pnpm dev
 
 ## Transcripts and the dataset
 
-The repo ships with a **sample dataset**: six episodes of *original placeholder dialogue*, written to exercise the game. While it's active, the app shows a "Sample transcripts loaded" banner. Episode titles, credits and air dates are real, and the guess form always lists all 250 episodes.
+The repo ships with a **sample dataset**: eight episodes (six transcripts, one `.srt` and one plain-text subtitle file) of *original placeholder dialogue*, written to exercise the game. While it's active, the app shows a "Sample transcripts loaded" banner. Episode titles, credits and air dates are real, and the guess form always lists all 250 episodes.
 
 To play with real dialogue:
 
-1. Add one UTF-8 `.txt` file per episode to `transcripts/`. Name each file with its episode code, for example `S01E01.txt`, `s1e1 - Pilot.txt` or `1x01.txt`.
+1. Add one UTF-8 file per episode to `transcripts/` (`.txt`, `.srt` or `.vtt`). Name each file with its episode code, for example `S01E01.txt`, `s1e1 - Pilot.srt` or `1x01.txt`.
 2. Write each line of dialogue as `Speaker: line`. A bracketed line (`[Dunphy kitchen]`), `---` or an `INT.`/`EXT.` heading starts a new scene. Stage directions in `( )` or `[ ]` are dropped, and lines without a speaker are joined to the line before them:
 
    ```text
@@ -58,6 +58,8 @@ To play with real dialogue:
    (Phil does a magic trick)
    Luke: Is that a real dove?
    ```
+
+   **Subtitles work too.** Drop in `.srt` or `.vtt` files, or a `.txt` file with plain subtitle text (one caption or paragraph per line, no names). A `.txt` file where fewer than 20% of lines have a `Name:` label is read as subtitles. The build joins captions split mid-sentence back together, splits `- ` dash lines into separate lines, drops `[sound effects]`, `(directions)` and ♪ song lyrics, and starts a new scene after a gap of 8 seconds or more (or at a `---` line in plain text). Subtitle takes hide speaker labels, skip the bonus round and allow 7 extra lines. Transcripts and subtitles can be mixed; if no episode has speaker names, the Character Win % and Character Streak are hidden too.
 
 3. Run `pnpm data:build`. It writes `public/data/*.json`, `src/data/characters.json` and `src/data/dataset-info.json`, and prints a warning for any file it skips.
 

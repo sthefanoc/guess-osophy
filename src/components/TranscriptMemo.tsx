@@ -4,15 +4,16 @@ import type { DailyGameState, DailyPuzzle, TranscriptLine } from '../types/game'
 import { formatDisplayDate } from '../lib/dateUtils';
 import {
   MAX_ATTEMPTS,
-  MAX_EXTRA_LINES,
   canAddNextLine,
   canAddPreviousLine,
   getAnonymizedSpeakerLabel,
   getExtraLinesUsed,
   getFullContextWindow,
+  getMaxExtraLines,
   getRevealedLines,
   getTotalLinesRevealed,
   isBonusRoundPending,
+  isBonusRoundEnabled,
   isGameFullyCompleted,
 } from '../lib/gameEngine';
 
@@ -49,8 +50,11 @@ export function TranscriptMemo({
   const isEpisodeOver = gameState.status !== 'playing';
   const isBonusPending = isBonusRoundPending(gameState);
   const isFullyCompleted = isGameFullyCompleted(gameState);
+  const maxExtraLines = getMaxExtraLines(gameState);
+  const hasSpeakers = isBonusRoundEnabled(gameState);
   const extraUsed = getExtraLinesUsed(gameState);
-  const extraRemaining = MAX_EXTRA_LINES - extraUsed;
+  const extraRemaining = maxExtraLines - extraUsed;
+  const fullContextWindow = getFullContextWindow(puzzle, maxExtraLines);
   const totalRevealed = getTotalLinesRevealed(gameState);
   const attemptsLeft = MAX_ATTEMPTS - gameState.attempts.length;
 
@@ -59,7 +63,7 @@ export function TranscriptMemo({
 
   const displayedLines: TranscriptLine[] =
     isFullyCompleted && showFullSceneAfterEnd
-      ? getFullContextWindow(puzzle)
+      ? fullContextWindow
       : getRevealedLines(gameState, puzzle);
 
   return (
@@ -86,7 +90,7 @@ export function TranscriptMemo({
           <div className="rounded-md border border-[#dccfbc] bg-[#f6efe2] px-2.5 py-1.5 text-xs font-semibold text-[#1b2631]">
             <span>Sentences shown: </span>
             <strong className="font-bold text-[#0f4c5c]">
-              {totalRevealed} / {1 + MAX_EXTRA_LINES}
+              {totalRevealed} / {1 + maxExtraLines}
             </strong>
           </div>
           {!isEpisodeOver && (
@@ -104,16 +108,20 @@ export function TranscriptMemo({
       <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#556069]">
         <span>
           {isFullyCompleted
-            ? 'Character names unlocked! Review the dialogue below:'
+            ? hasSpeakers
+              ? 'Character names unlocked! Review the dialogue below:'
+              : 'That’s a wrap! Review the dialogue below:'
             : isBonusPending
               ? 'Bonus Round active! Guess who said the opening line to unlock everyone’s names.'
-              : `Names are bleeped out until you finish. Extra lines remaining: ${extraRemaining} of ${MAX_EXTRA_LINES}.`}
+              : hasSpeakers
+                ? `Names are bleeped out until you finish. Extra lines remaining: ${extraRemaining} of ${maxExtraLines}.`
+                : `Subtitle take: no speaker names, so you get ${maxExtraLines} extra lines. Remaining: ${extraRemaining}.`}
         </span>
         <div
           className="flex items-center gap-1.5"
-          aria-label={`${extraUsed} of ${MAX_EXTRA_LINES} extra lines added`}
+          aria-label={`${extraUsed} of ${maxExtraLines} extra lines added`}
         >
-          {Array.from({ length: MAX_EXTRA_LINES }).map((_, idx) => (
+          {Array.from({ length: maxExtraLines }).map((_, idx) => (
             <span
               key={idx}
               className={`h-2.5 w-2.5 rounded-full border ${
@@ -139,7 +147,7 @@ export function TranscriptMemo({
             <span>
               {extraRemaining > 0
                 ? `Add Previous Line (${extraRemaining} extra left)`
-                : 'Maximum 5 Extra Lines Reached'}
+                : `Maximum ${maxExtraLines} Extra Lines Reached`}
             </span>
           </button>
         </div>
@@ -180,18 +188,24 @@ export function TranscriptMemo({
                     : 'border-[#e9dfcf] bg-white/80'
                 }`}
               >
-                <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-                  <span
-                    className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold tracking-wider uppercase ${badgeStyle}`}
-                  >
-                    {speakerLabel}
-                  </span>
-                  {isStart && (
-                    <span className="rounded-full bg-[#ffd166] px-2.5 py-0.5 text-[10px] font-extrabold tracking-wider text-[#5a3d00] uppercase">
-                      Today&rsquo;s Opening Line
-                    </span>
-                  )}
-                </div>
+                {(line.speaker || isStart) && (
+                  <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                    {line.speaker ? (
+                      <span
+                        className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold tracking-wider uppercase ${badgeStyle}`}
+                      >
+                        {speakerLabel}
+                      </span>
+                    ) : (
+                      <span />
+                    )}
+                    {isStart && (
+                      <span className="rounded-full bg-[#ffd166] px-2.5 py-0.5 text-[10px] font-extrabold tracking-wider text-[#5a3d00] uppercase">
+                        Today&rsquo;s Opening Line
+                      </span>
+                    )}
+                  </div>
+                )}
                 <p className="font-script text-[15px] leading-relaxed text-[#1b2631] sm:text-base">
                   &ldquo;{line.text}&rdquo;
                 </p>
@@ -214,7 +228,7 @@ export function TranscriptMemo({
             <span>
               {extraRemaining > 0
                 ? `Add Next Line (${extraRemaining} extra left)`
-                : 'Maximum 5 Extra Lines Reached'}
+                : `Maximum ${maxExtraLines} Extra Lines Reached`}
             </span>
           </button>
         </div>
@@ -230,7 +244,7 @@ export function TranscriptMemo({
             <span>
               {showFullSceneAfterEnd
                 ? `Show Only My ${totalRevealed} Used Sentence${totalRevealed === 1 ? '' : 's'}`
-                : 'Reveal All 11 Surrounding Scene Lines'}
+                : `Reveal All ${fullContextWindow.length} Surrounding Lines`}
             </span>
           </button>
         </div>

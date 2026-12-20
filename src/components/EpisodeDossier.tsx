@@ -16,7 +16,8 @@ import {
 import type { DailyGameState, DailyPuzzle, UserStats } from '../types/game';
 import { formatDisplayDate } from '../lib/dateUtils';
 import {
-  MAX_EXTRA_LINES,
+  getMaxExtraLines,
+  isBonusRoundEnabled,
   getTotalLinesRevealed,
   isGameFullyCompleted,
 } from '../lib/gameEngine';
@@ -58,6 +59,8 @@ export function EpisodeDossier({
 
   const won = gameState.status === 'won';
   const bonusWon = gameState.bonusCorrect === true;
+  const hasBonus = isBonusRoundEnabled(gameState);
+  const maxLines = 1 + getMaxExtraLines(gameState);
   const { episodeMeta } = puzzle;
   const startingLine = puzzle.lines[puzzle.startLineIndex];
   const sentencesUsed = getTotalLinesRevealed(gameState);
@@ -113,32 +116,34 @@ export function EpisodeDossier({
 
       {/* Complete Episode Metadata Dossier */}
       <div className="p-5 sm:p-6">
-        {/* Bonus Round Verdict Banner */}
-        <div
-          className={`mb-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border px-4 py-3 text-xs font-bold ${
-            bonusWon
-              ? 'border-[#166534]/35 bg-[#dcfce7] text-[#166534]'
-              : 'border-[#991b1b]/30 bg-[#fee2e2] text-[#991b1b]'
-          }`}
-        >
-          <div className="flex items-center gap-2">
-            {bonusWon ? (
-              <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
-            ) : (
-              <XCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-            )}
-            <span>
-              {bonusWon
-                ? `Bonus Round Correct! ${startingLine?.speaker ?? 'Unknown'} said the opening line.`
-                : `Bonus Round Missed — You guessed “${gameState.bonusGuess}”, spoken by ${
-                    startingLine?.speaker ?? 'Unknown'
-                  }.`}
+        {/* Bonus Round Verdict Banner (only for takes with a known speaker) */}
+        {hasBonus && (
+          <div
+            className={`mb-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border px-4 py-3 text-xs font-bold ${
+              bonusWon
+                ? 'border-[#166534]/35 bg-[#dcfce7] text-[#166534]'
+                : 'border-[#991b1b]/30 bg-[#fee2e2] text-[#991b1b]'
+            }`}
+          >
+            <div className="flex items-center gap-2">
+              {bonusWon ? (
+                <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+              ) : (
+                <XCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+              )}
+              <span>
+                {bonusWon
+                  ? `Bonus Round Correct! ${startingLine?.speaker ?? 'Unknown'} said the opening line.`
+                  : `Bonus Round Missed — You guessed “${gameState.bonusGuess}”, spoken by ${
+                      startingLine?.speaker ?? 'Unknown'
+                    }.`}
+              </span>
+            </div>
+            <span className="tracking-wider uppercase">
+              {bonusWon ? '+1 Character Streak' : 'Character Streak Reset'}
             </span>
           </div>
-          <span className="tracking-wider uppercase">
-            {bonusWon ? '+1 Character Streak' : 'Character Streak Reset'}
-          </span>
-        </div>
+        )}
 
         <div className="rounded-lg border border-[#dccfbc] bg-[#fbf5ea] p-4 sm:p-5">
           <div className="flex flex-wrap items-start justify-between gap-2 border-b border-[#e6dac8] pb-3">
@@ -168,11 +173,12 @@ export function EpisodeDossier({
               />
               <div>
                 <dt className="font-bold text-[#556069] uppercase">
-                  Starting Line Speaker
+                  {hasBonus ? 'Starting Line Speaker' : 'Lines Revealed'}
                 </dt>
                 <dd className="mt-0.5 text-sm font-bold text-[#1b2631]">
-                  {startingLine?.speaker ?? 'Unknown'} ({sentencesUsed} /{' '}
-                  {1 + MAX_EXTRA_LINES} sentences revealed)
+                  {hasBonus
+                    ? `${startingLine?.speaker || 'Unknown'} (${sentencesUsed} / ${maxLines} sentences revealed)`
+                    : `${sentencesUsed} / ${maxLines} subtitle lines`}
                 </dd>
               </div>
             </div>

@@ -4,8 +4,10 @@
  * Usage:
  *   node scripts/build-dataset.mjs <transcripts-dir> [--sample]
  *
- * Input: one UTF-8 .txt file per episode, named with its season/episode code
- * (e.g. `S01E01.txt`, `s1e1 - Pilot.txt`, `1x01.txt`). Inside each file:
+ * Input: one UTF-8 file per episode, named with its season/episode code
+ * (e.g. `S01E01.txt`, `s1e1 - Pilot.srt`, `1x01.vtt`).
+ *
+ * Transcripts (.txt with `Speaker: line` dialogue) look like this:
  *
  *   [Dunphy house - kitchen]          <- bracketed line / `---` / INT./EXT. = new scene
  *   Phil: Good morning, family!       <- `Speaker: dialogue`
@@ -13,6 +15,11 @@
  *   (Phil does a magic trick)         <- stage directions are dropped
  *   Luke: Is that a real dove?
  *   And why is it in the toaster?     <- un-prefixed text continues the previous line
+ *
+ * Subtitles have no speaker names: .srt / .vtt files, or a .txt file where
+ * fewer than 20% of lines have a `Name:` label (e.g. text copied from a
+ * subtitle site). Cues are merged into whole sentences, long timing gaps become
+ * scene breaks, and those takes skip the bonus round in the app (speaker '').
  *
  * Output:
  *   public/data/season-N.json    lazy-loaded transcripts [speaker, text, scene][] per episode
@@ -26,6 +33,11 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import {
+  looksLikePlainSubtitles,
+  parsePlainSubtitles,
+  parseTimedSubtitles,
+} from './lib/subtitles.mjs';
 
 const projectRoot = path.resolve(import.meta.dirname, '..');
 const args = process.argv.slice(2);
@@ -179,10 +191,27 @@ const characterCounts = new Map();
 const rawCandidates = [];
 let totalLines = 0;
 let episodesWithTranscripts = 0;
+let subtitleEpisodes = 0;
+
+/** Context lines each side a candidate needs: matches the app's extra-line limit. */
+const TRANSCRIPT_CONTEXT = 5;
+const SUBTITLE_CONTEXT = 7;
+
+function readEpisode(fileName) {
+  const raw = fs.readFileSync(path.join(transcriptsDir, fileName), 'utf8');
+  if (/\.(?:srt|vtt)$/i.test(fileName)) {
+    return { lines: parseTimedSubtitles(raw), isSubtitle: true };
+  }
+  const transcript = parseTranscript(raw);
+  if (looksLikePlainSubtitles(raw, transcript.length)) {
+    return { lines: parsePlainSubtitles(raw), isSubtitle: true };
+  }
+  return { lines: transcript, isSubtitle: false };
+}
 
 const files = fs
   .readdirSync(transcriptsDir)
-  .filter((name) => name.toLowerCase().endsWith('.txt'))
+  .filter((name) => /\.(?:txt|srt|vtt)$/i.test(name))
   .sort();
 
 for (const fileName of files) {
@@ -197,9 +226,9 @@ for (const fileName of files) {
     continue;
   }
 
-  const lines = parseTranscript(fs.readFileSync(path.join(transcriptsDir, fileName), 'utf8'));
+  const { lines, isSubtitle } = readEpisode(fileName);
   if (lines.length === 0) {
-    console.warn(`⚠︎ Skipping ${fileName}: no "Speaker: line" dialogue found.`);
+    console.warn(`⚠︎ Skipping ${fileName}: no dialogue found.`);
     continue;
   }
   if (lines.length >= 10_000) {
@@ -212,15 +241,18 @@ for (const fileName of files) {
   }
   seasonFiles.get(season)[String(episode)] = lines;
   episodesWithTranscripts++;
+  if (isSubtitle) subtitleEpisodes++;
   totalLines += lines.length;
 
   for (const [speaker] of lines) {
+    if (!speaker) continue;
     characterCounts.set(speaker, (characterCounts.get(speaker) || 0) + 1);
   }
 
-  // Candidate starting lines: >= 5 lines of context on both sides, mid-scene,
-  // long enough to be interesting and not a throwaway filler line.
-  for (let i = 5; i < lines.length - 5; i++) {
+  // Candidate starting lines: enough context on both sides (5 for transcripts,
+  // 7 for subtitles), mid-scene, long enough to be interesting and not filler.
+  const context = isSubtitle ? SUBTITLE_CONTEXT : TRANSCRIPT_CONTEXT;
+  for (let i = context; i < lines.length - context; i++) {
     const [, text, sceneIdx] = lines[i];
     const words = text.split(/\s+/);
     const sameSceneNeighbors =
@@ -330,10 +362,13 @@ const info = {
   episodesWithTranscripts,
   totalLines,
   puzzleCandidates: schedule.length,
+  hasSpeakers: characterCounts.size > 0,
+  subtitleEpisodes,
 };
 fs.writeFileSync(path.join(srcDataDir, 'dataset-info.json'), JSON.stringify(info, null, 2) + '\n');
 
 console.log(
   `Built ${isSample ? 'SAMPLE ' : ''}dataset ${datasetId}@${datasetVersion}: ${episodesWithTranscripts} episodes, ` +
-    `${totalLines} lines, ${schedule.length} daily puzzle candidates, ${characters.length} characters.`,
+    `${totalLines} lines, ${schedule.length} daily puzzle candidates, ${characters.length} characters` +
+    (subtitleEpisodes > 0 ? ` (${subtitleEpisodes} from subtitles, no bonus round).` : '.'),
 );
