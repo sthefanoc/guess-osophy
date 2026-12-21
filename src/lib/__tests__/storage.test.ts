@@ -344,4 +344,38 @@ describe('storage & independent streaks', () => {
     expect(stats.gamesPlayed).toBe(2);
     expect(getEffectiveEpisodeStreak(stats, '2026-12-14')).toBe(0);
   });
+
+  it('records subtitle takes as complete and lets them bridge the character streak', () => {
+    const subtitle = (dateKey: string, puzzleNumber: number): DailyPuzzle => {
+      const base = makePuzzle(dateKey, puzzleNumber);
+      return { ...base, lines: base.lines.map((line) => ({ ...line, speaker: '' })) };
+    };
+    let stats = createEmptyStats();
+
+    // Day 1: named take, bonus won → character streak 1
+    const p1 = makePuzzle('2026-12-13', 347);
+    let s1 = submitGuess(createInitialGameState(p1), p1, 2, 1, 'The Old Wagon').nextState;
+    s1 = submitBonusGuess(s1, p1, 'Phil').nextState;
+    stats = recordCompletedGame(stats, s1, p1);
+    expect(stats.characterStreak).toBe(1);
+
+    // Day 2: subtitle take, no bonus round → complete, streak carried
+    const p2 = subtitle('2026-12-14', 348);
+    const s2 = submitGuess(createInitialGameState(p2), p2, 2, 1, 'The Old Wagon').nextState;
+    stats = recordCompletedGame(stats, s2, p2);
+    expect(stats.history['2026-12-14']?.bonusEnabled).toBe(false);
+    expect(stats.bonusPlayed).toBe(1);
+    expect(stats.currentStreak).toBe(2);
+    expect(getArchivePuzzleStatus('2026-12-14', 348, stats, { '2026-12-14': s2 })).toBe('won');
+    expect(getArchivePuzzleStatus('2026-12-14', 348, stats, {})).toBe('won');
+    expect(getEffectiveCharacterStreak(stats, '2026-12-15')).toBe(1);
+
+    // Day 3: named take, bonus won → streak continues to 2
+    const p3 = makePuzzle('2026-12-15', 349);
+    let s3 = submitGuess(createInitialGameState(p3), p3, 2, 1, 'The Old Wagon').nextState;
+    s3 = submitBonusGuess(s3, p3, 'Phil').nextState;
+    stats = recordCompletedGame(stats, s3, p3);
+    expect(stats.characterStreak).toBe(2);
+    expect(stats.maxCharacterStreak).toBe(2);
+  });
 });

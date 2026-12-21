@@ -8,19 +8,30 @@ import { isCharacterGuessCorrect, resolveCharacterName } from './characters';
 import { getAppUrl } from './appConfig';
 import { formatShortDate } from './dateUtils';
 
+/** Extra context lines for transcripts with speaker names. */
 export const MAX_EXTRA_LINES = 5;
+/** Subtitle lines carry no speaker clues, so those takes allow more context. */
+export const SUBTITLE_MAX_EXTRA_LINES = 7;
 export const MAX_ATTEMPTS = 3;
 export const SHARE_APP_URL = getAppUrl();
 
+/** True when the take's opening line has a known speaker, i.e. the bonus round is playable. */
+export function puzzleHasSpeakers(puzzle: DailyPuzzle): boolean {
+  return Boolean(puzzle.lines[puzzle.startLineIndex]?.speaker);
+}
+
 export function createInitialGameState(puzzle: DailyPuzzle): DailyGameState {
   const startLine = puzzle.lines[puzzle.startLineIndex];
+  const bonusEnabled = puzzleHasSpeakers(puzzle);
   return {
     dateKey: puzzle.dateKey,
     puzzleNumber: puzzle.puzzleNumber,
     ...(puzzle.puzzleId !== undefined ? { puzzleId: puzzle.puzzleId } : {}),
     beforeCount: 0,
     afterCount: 0,
-    speakerOrder: startLine ? [startLine.speaker] : [],
+    speakerOrder: startLine?.speaker ? [startLine.speaker] : [],
+    bonusEnabled,
+    maxExtraLines: bonusEnabled ? MAX_EXTRA_LINES : SUBTITLE_MAX_EXTRA_LINES,
     attempts: [],
     status: 'playing',
     bonusGuess: null,
@@ -39,12 +50,25 @@ export function isSavedStateForPuzzle(
   return state.puzzleId === puzzle.puzzleId;
 }
 
+/** Saved states from before this flag existed always had a bonus round. */
+export function isBonusRoundEnabled(state: DailyGameState): boolean {
+  return state.bonusEnabled !== false;
+}
+
+export function getMaxExtraLines(state: DailyGameState): number {
+  return state.maxExtraLines ?? MAX_EXTRA_LINES;
+}
+
 export function isBonusRoundPending(state: DailyGameState): boolean {
-  return state.status !== 'playing' && state.bonusGuess === null;
+  return (
+    state.status !== 'playing' && isBonusRoundEnabled(state) && state.bonusGuess === null
+  );
 }
 
 export function isGameFullyCompleted(state: DailyGameState): boolean {
-  return state.status !== 'playing' && state.bonusGuess !== null;
+  return (
+    state.status !== 'playing' && (!isBonusRoundEnabled(state) || state.bonusGuess !== null)
+  );
 }
 
 export function getExtraLinesUsed(state: DailyGameState): number {
@@ -58,7 +82,7 @@ export function getTotalLinesRevealed(state: DailyGameState): number {
 export function canAddPreviousLine(state: DailyGameState, puzzle: DailyPuzzle): boolean {
   return (
     state.status === 'playing' &&
-    getExtraLinesUsed(state) < MAX_EXTRA_LINES &&
+    getExtraLinesUsed(state) < getMaxExtraLines(state) &&
     puzzle.startLineIndex - state.beforeCount - 1 >= 0
   );
 }
@@ -66,13 +90,13 @@ export function canAddPreviousLine(state: DailyGameState, puzzle: DailyPuzzle): 
 export function canAddNextLine(state: DailyGameState, puzzle: DailyPuzzle): boolean {
   return (
     state.status === 'playing' &&
-    getExtraLinesUsed(state) < MAX_EXTRA_LINES &&
+    getExtraLinesUsed(state) < getMaxExtraLines(state) &&
     puzzle.startLineIndex + state.afterCount + 1 < puzzle.lines.length
   );
 }
 
 function appendSpeakerOrder(order: string[], speaker: string): string[] {
-  return order.includes(speaker) ? order : [...order, speaker];
+  return !speaker || order.includes(speaker) ? order : [...order, speaker];
 }
 
 export function addPreviousLine(
@@ -116,9 +140,12 @@ export function getRevealedLines(
   return puzzle.lines.slice(start, end + 1);
 }
 
-export function getFullContextWindow(puzzle: DailyPuzzle): TranscriptLine[] {
-  const start = Math.max(0, puzzle.startLineIndex - MAX_EXTRA_LINES);
-  const end = Math.min(puzzle.lines.length - 1, puzzle.startLineIndex + MAX_EXTRA_LINES);
+export function getFullContextWindow(
+  puzzle: DailyPuzzle,
+  maxExtraLines: number = MAX_EXTRA_LINES,
+): TranscriptLine[] {
+  const start = Math.max(0, puzzle.startLineIndex - maxExtraLines);
+  const end = Math.min(puzzle.lines.length - 1, puzzle.startLineIndex + maxExtraLines);
   return puzzle.lines.slice(start, end + 1);
 }
 
@@ -209,6 +236,12 @@ export function submitBonusGuess(
       error: 'Finish guessing the episode before entering the bonus round.',
     };
   }
+  if (!isBonusRoundEnabled(state)) {
+    return {
+      nextState: state,
+      error: 'This take has no bonus round because its speakers are unknown.',
+    };
+  }
   if (state.bonusGuess !== null) {
     return {
       nextState: state,
@@ -272,7 +305,7 @@ export function buildShareSummary(
   state: DailyGameState,
   puzzle?: DailyPuzzle | null,
 ): string {
-  const maxLines = 1 + MAX_EXTRA_LINES;
+  const maxLines = 1 + getMaxExtraLines(state);
   const outcome =
     state.status === 'won'
       ? `${state.attempts.length}/${MAX_ATTEMPTS} tries`

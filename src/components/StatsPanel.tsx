@@ -11,6 +11,7 @@ import {
 import type { DailyGameState, DailyPuzzle, UserStats } from '../types/game';
 import { getCountdownToLocalMidnight } from '../lib/dateUtils';
 import { buildShareSummary, isGameFullyCompleted } from '../lib/gameEngine';
+import { DATASET_INFO } from '../lib/dataset';
 import { shareResultsMessage } from '../lib/share';
 import {
   getEffectiveCharacterStreak,
@@ -165,7 +166,9 @@ export function StatsPanel({
   return (
     <div className="space-y-5">
       {/* KPI Tiles */}
-      <dl className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+      <dl
+        className={`grid grid-cols-2 gap-2.5 ${DATASET_INFO.hasSpeakers ? 'sm:grid-cols-4' : 'sm:grid-cols-3'}`}
+      >
         <div className="rounded-md border border-[#e6dac8] bg-[#fbf5ea] p-3 text-center">
           <dt className="text-[11px] font-bold tracking-wider text-[#556069] uppercase">
             Played
@@ -184,14 +187,16 @@ export function StatsPanel({
           </dd>
         </div>
 
-        <div className="rounded-md border border-[#e6dac8] bg-[#fbf5ea] p-3 text-center">
-          <dt className="text-[11px] font-bold tracking-wider text-[#556069] uppercase">
-            Character Win %
-          </dt>
-          <dd className="mt-0.5 text-2xl font-extrabold text-[#0f4c5c]">
-            {characterWinPercent}%
-          </dd>
-        </div>
+        {DATASET_INFO.hasSpeakers && (
+          <div className="rounded-md border border-[#e6dac8] bg-[#fbf5ea] p-3 text-center">
+            <dt className="text-[11px] font-bold tracking-wider text-[#556069] uppercase">
+              Character Win %
+            </dt>
+            <dd className="mt-0.5 text-2xl font-extrabold text-[#0f4c5c]">
+              {characterWinPercent}%
+            </dd>
+          </div>
+        )}
 
         <div className="rounded-md border border-[#e6dac8] bg-[#fbf5ea] p-3 text-center">
           <dt className="text-[11px] font-bold tracking-wider text-[#556069] uppercase">
@@ -209,7 +214,9 @@ export function StatsPanel({
           <Flame className="h-3.5 w-3.5 text-[#e76f51]" aria-hidden="true" />
           <span>Streaks</span>
         </h3>
-        <dl className="mt-2.5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <dl
+          className={`mt-2.5 grid grid-cols-1 gap-3 ${DATASET_INFO.hasSpeakers ? 'sm:grid-cols-2' : ''}`}
+        >
           <div className="flex items-center justify-between rounded-md border border-[#dccfbc] bg-[#fbf5ea] px-4 py-3">
             <div className="flex items-center gap-2.5">
               <div
@@ -235,30 +242,32 @@ export function StatsPanel({
             </dd>
           </div>
 
-          <div className="flex items-center justify-between rounded-md border border-[#dccfbc] bg-[#fbf5ea] px-4 py-3">
-            <div className="flex items-center gap-2.5">
-              <div
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#e76f51] text-white"
-                aria-hidden="true"
+          {DATASET_INFO.hasSpeakers && (
+            <div className="flex items-center justify-between rounded-md border border-[#dccfbc] bg-[#fbf5ea] px-4 py-3">
+              <div className="flex items-center gap-2.5">
+                <div
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#e76f51] text-white"
+                  aria-hidden="true"
+                >
+                  <UserCheck className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div>
+                  <dt className="text-xs font-extrabold tracking-wide text-[#0f4c5c] uppercase">
+                    Character Streak
+                  </dt>
+                  <dd className="text-[11px] font-semibold text-[#556069]">
+                    Best: {stats.maxCharacterStreak}
+                  </dd>
+                </div>
+              </div>
+              <dd
+                data-testid="character-streak-value"
+                className="text-2xl font-extrabold text-[#0f4c5c]"
               >
-                <UserCheck className="h-4 w-4" aria-hidden="true" />
-              </div>
-              <div>
-                <dt className="text-xs font-extrabold tracking-wide text-[#0f4c5c] uppercase">
-                  Character Streak
-                </dt>
-                <dd className="text-[11px] font-semibold text-[#556069]">
-                  Best: {stats.maxCharacterStreak}
-                </dd>
-              </div>
+                {activeCharacterStreak}
+              </dd>
             </div>
-            <dd
-              data-testid="character-streak-value"
-              className="text-2xl font-extrabold text-[#0f4c5c]"
-            >
-              {activeCharacterStreak}
-            </dd>
-          </div>
+          )}
         </dl>
       </div>
 

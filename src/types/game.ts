@@ -22,10 +22,15 @@ export interface DatasetInfo {
   episodesWithTranscripts: number;
   totalLines: number;
   puzzleCandidates: number;
+  /** True when at least one episode has speaker names (enables the bonus round). */
+  hasSpeakers: boolean;
+  /** Episodes built from subtitles without speaker names. */
+  subtitleEpisodes: number;
 }
 
 export interface TranscriptLine {
   lineIndex: number;
+  /** Character name, or '' when the source (e.g. subtitles) has no speaker names. */
   speaker: string;
   text: string;
   scene: number;
@@ -60,6 +65,10 @@ export interface DailyGameState {
   puzzleNumber: number;
   /** Quote this progress belongs to; saved progress is discarded if the quote changes. */
   puzzleId?: number;
+  /** False when the opening line has no known speaker (subtitle sources). Defaults to true. */
+  bonusEnabled?: boolean;
+  /** Extra context lines allowed for this take. Defaults to MAX_EXTRA_LINES. */
+  maxExtraLines?: number;
   beforeCount: number;
   afterCount: number;
   speakerOrder: string[];
@@ -78,6 +87,8 @@ export interface CompletedGameRecord {
   season: number;
   episode: number;
   bonusAnswered?: boolean;
+  /** False when this take had no bonus round; such days don't break the character streak. */
+  bonusEnabled?: boolean;
   bonusCorrect?: boolean | null;
   bonusGuess?: string | null;
 }

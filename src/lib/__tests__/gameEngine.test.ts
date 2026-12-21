@@ -4,6 +4,7 @@ import {
   MAX_ATTEMPTS,
   MAX_EXTRA_LINES,
   SHARE_APP_URL,
+  SUBTITLE_MAX_EXTRA_LINES,
   addNextLine,
   addPreviousLine,
   buildShareSummary,
@@ -268,5 +269,55 @@ describe('gameEngine', () => {
     // Legacy saved state without puzzleId still matches by puzzle number
     const { puzzleId: _ignored, ...legacy } = saved;
     expect(isSavedStateForPuzzle(legacy, withId)).toBe(true);
+  });
+
+  it('runs subtitle takes (no speaker names) without a bonus round and with 7 extra lines', () => {
+    const named = createMockPuzzle();
+    const puzzle: DailyPuzzle = {
+      ...named,
+      startLineIndex: 7,
+      lines: Array.from({ length: 15 }, (_, idx) => ({
+        lineIndex: idx,
+        speaker: '',
+        text: idx === 7 ? 'Sometimes I just stand out here and admire the grill.' : `Line ${idx}.`,
+        scene: 0,
+      })),
+    };
+
+    let state = createInitialGameState(puzzle);
+    expect(state.bonusEnabled).toBe(false);
+    expect(state.maxExtraLines).toBe(SUBTITLE_MAX_EXTRA_LINES);
+    expect(state.speakerOrder).toEqual([]);
+
+    for (let i = 0; i < SUBTITLE_MAX_EXTRA_LINES; i++) {
+      state = i % 2 === 0 ? addPreviousLine(state, puzzle) : addNextLine(state, puzzle);
+    }
+    expect(getTotalLinesRevealed(state)).toBe(1 + SUBTITLE_MAX_EXTRA_LINES);
+    expect(canAddPreviousLine(state, puzzle)).toBe(false);
+    expect(canAddNextLine(state, puzzle)).toBe(false);
+    expect(state.speakerOrder).toEqual([]);
+
+    state = submitGuess(state, puzzle, 4, 9, 'When a Tree Falls').nextState;
+    expect(state.status).toBe('won');
+    // Finished straight away: no bonus round to wait for.
+    expect(isBonusRoundPending(state)).toBe(false);
+    expect(isGameFullyCompleted(state)).toBe(true);
+
+    const bonus = submitBonusGuess(state, puzzle, 'Phil');
+    expect(bonus.error).toMatch(/no bonus round/i);
+    expect(bonus.nextState).toBe(state);
+
+    const share = buildShareSummary(state, puzzle);
+    expect(share).not.toContain('Bonus');
+    expect(share).toContain(`Try 1: 🎬${1 + SUBTITLE_MAX_EXTRA_LINES}/${1 + SUBTITLE_MAX_EXTRA_LINES} 🟩🟩`);
+  });
+
+  it('treats saved states from before the bonus flag existed as having a bonus round', () => {
+    const puzzle = createMockPuzzle();
+    const { bonusEnabled: _b, maxExtraLines: _m, ...legacy } = createInitialGameState(puzzle);
+    const finished = submitGuess(legacy, puzzle, 4, 9, 'When a Tree Falls').nextState;
+    expect(isBonusRoundPending(finished)).toBe(true);
+    expect(isGameFullyCompleted(finished)).toBe(false);
+    expect(MAX_EXTRA_LINES).toBe(5);
   });
 });
