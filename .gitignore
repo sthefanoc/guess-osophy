@@ -6,3 +6,8 @@ dist-ssr
 coverage
 *.tsbuildinfo
 .vite
+
+# Real transcripts supplied locally (only the bundled sample set is committed)
+transcripts/*
+!transcripts/sample/
+.claude/

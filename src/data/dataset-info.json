@@ -1,0 +1,10 @@
+{
+  "id": "sample",
+  "version": "db5347da31",
+  "isSample": true,
+  "episodesWithTranscripts": 8,
+  "totalLines": 180,
+  "puzzleCandidates": 59,
+  "hasSpeakers": true,
+  "subtitleEpisodes": 2
+}
